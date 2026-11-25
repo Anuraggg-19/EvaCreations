@@ -1,0 +1,34 @@
+{
+  "slides": [
+    {
+      "id": "everyday",
+      "category": "earrings",
+      "eyebrow": "THE EVA COLLECTION",
+      "heading": "A little detail.\nA lasting impression.",
+      "description": "Find the pieces that feel a little more like you.",
+      "cta": "Explore the collection",
+      "focalPoint": "center"
+    },
+    {
+      "id": "necklines",
+      "category": "mangalsutra",
+      "eyebrow": "CLOSE TO YOUR HEART",
+      "heading": "Make the everyday\nfeel extraordinary.",
+      "description": "Discover the details of our mangalsutra collection.",
+      "cta": "Discover mangalsutra",
+      "focalPoint": "center"
+    },
+    {
+      "id": "together",
+      "category": "pendant-necklaces",
+      "eyebrow": "BEAUTIFULLY TOGETHER",
+      "heading": "Some things just\nbelong together.",
+      "description": "Explore our pendants with matching chains.",
+      "cta": "Explore pendant necklaces",
+      "focalPoint": "center"
+    }
+  ],
+  "categoryCovers": {},
+  "featuredProductIds": [],
+  "note": "Editorial copy is provisional for merchant approval. Set categoryCovers to local product IDs and featuredProductIds to explicit IDs. All photographs come from the actual catalogue."
+}

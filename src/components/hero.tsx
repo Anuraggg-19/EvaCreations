@@ -1,0 +1,16 @@
+﻿'use client';
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
+import type { Photo } from '@/lib/types';
+import { PhotoImage } from './product-card';
+export type Slide={id:string;image:Photo;mobileImage?:Photo;eyebrow:string;heading:string;description:string;cta:string;href:string;focalPoint?:string};
+export function Hero({slides}:{slides:Slide[]}){
+  const [index,setIndex]=useState(0),[paused,setPaused]=useState(false),[hover,setHover]=useState(false),[reduced,setReduced]=useState(true);const touch=useRef(0);
+  useEffect(()=>{const media=window.matchMedia('(prefers-reduced-motion: reduce)');setReduced(media.matches);const update=()=>setReduced(media.matches);media.addEventListener('change',update);return()=>media.removeEventListener('change',update);},[]);
+  useEffect(()=>{if(paused||hover||reduced||slides.length<2)return;const timer=setInterval(()=>setIndex(i=>(i+1)%slides.length),5500);return()=>clearInterval(timer);},[paused,hover,reduced,slides.length]);
+  if(!slides.length)return null;
+  const change=(i:number)=>{setIndex((i+slides.length)%slides.length);setPaused(true);};
+  return <section className="hero" aria-label="EVA collection highlights" aria-roledescription="carousel" onMouseEnter={()=>setHover(true)} onMouseLeave={()=>setHover(false)} onFocusCapture={()=>setPaused(true)} onTouchStart={e=>{touch.current=e.changedTouches[0].clientX;}} onTouchEnd={e=>{const d=e.changedTouches[0].clientX-touch.current;if(Math.abs(d)>45)change(index+(d<0?1:-1));}} onKeyDown={e=>{if(e.key==='ArrowRight'){e.preventDefault();change(index+1);}if(e.key==='ArrowLeft'){e.preventDefault();change(index-1);}}}><div className="hero-main">{slides.map((slide,i)=><div key={slide.id} className={`hero-slide ${i===index?'is-current':''}`} aria-hidden={i!==index} inert={i!==index}><div className="hero-copy"><span className="eyebrow light"><span/> {slide.eyebrow}</span><h1>{slide.heading}</h1><p>{slide.description}</p><Link className="button ivory" href={slide.href}>{slide.cta} <ArrowRight size={17}/></Link><span className="hero-signature">The art of a little extra.</span></div><div className="hero-photo" style={{'--focal':slide.focalPoint||'center'} as React.CSSProperties}><PhotoImage photo={slide.image} priority={i===0} sizes="(max-width:640px) 100vw, 55vw"/>{slide.mobileImage&&<PhotoImage photo={slide.mobileImage} className="hero-mobile-photo"/>}<div className="image-note"><span>EVA / THE COLLECTION</span><span>Original jewellery, in focus</span></div></div></div>)}</div><div className="hero-controls"><div><span className="slide-number">0{index+1}</span><span className="slide-line"/><span className="slide-total">0{slides.length}</span></div><div className="hero-dots">{slides.map((s,i)=><button key={s.id} aria-label={`Show slide ${i+1}: ${s.eyebrow}`} aria-current={i===index} onClick={()=>change(i)}/>)}</div><div><button aria-label="Previous slide" onClick={()=>change(index-1)}><ChevronLeft size={18}/></button><button aria-label={paused?'Resume slideshow':'Pause slideshow'} onClick={()=>setPaused(x=>!x)}>{paused?<Play size={14}/>:<Pause size={14}/>}</button><button aria-label="Next slide" onClick={()=>change(index+1)}><ChevronRight size={18}/></button></div></div></section>;
+}
+

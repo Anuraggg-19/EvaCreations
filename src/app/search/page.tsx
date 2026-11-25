@@ -1,0 +1,6 @@
+import { matchesProduct } from '@/lib/catalogue-identity';
+import { isShopify, searchProducts } from '@/lib/shopify';
+import { getCatalogue } from '@/lib/catalogue';
+import { CatalogueGrid } from '@/components/catalogue-grid';
+export const metadata={title:'Search jewellery',robots:{index:false}};
+export default async function SearchPage({searchParams}:{searchParams:Promise<Record<string,string>>}){const initial=await searchParams,q=(initial.q||'').trim().slice(0,100),c=await getCatalogue();const products=isShopify()&&q?(await searchProducts(q)).map(p=>({...p,categoryIds:c.products.find(x=>x.id===p.id)?.categoryIds||[]})):q?c.products.filter(p=>matchesProduct(p,q)):c.products;return <div className="section page-section"><div className="collection-heading"><span className="eyebrow">FIND YOUR NEXT FAVOURITE</span><h1>{q?`Results for “${q}”`:'Search the collection'}</h1><form className="page-search" action="/search"><input name="q" aria-label="Search the collection" defaultValue={q} placeholder="Earrings, necklaces, a little inspiration…"/><button className="button">Search</button></form></div><CatalogueGrid key={q} products={products} categories={c.categories} basePath="/search" initial={initial}/></div>;}

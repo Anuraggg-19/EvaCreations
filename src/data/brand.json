@@ -1,0 +1,61 @@
+{
+  "name": "EVA Creations",
+  "wordmark": "EVA",
+  "wordmarkSubtitle": "CREATIONS",
+  "logo": null,
+  "tagline": "A little elegance, every day.",
+  "footerTagline": "Little details.\nEndless possibilities.",
+  "signoff": "Jewellery. Personally yours.",
+  "socialLinks": [],
+  "navigation": [
+    {
+      "label": "Our story",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "footerExplore": [
+    {
+      "label": "All jewellery",
+      "href": "/collections/all"
+    },
+    {
+      "label": "Our story",
+      "href": "/about"
+    },
+    {
+      "label": "Your wishlist",
+      "href": "/wishlist"
+    }
+  ],
+  "footerConnect": [
+    {
+      "label": "Contact us",
+      "href": "/contact"
+    },
+    {
+      "label": "Appointments",
+      "href": "/appointment"
+    },
+    {
+      "label": "Your account",
+      "href": "/account"
+    }
+  ],
+  "editorial": {
+    "category": "pendant-necklaces",
+    "eyebrow": "A LITTLE MORE YOU",
+    "heading": "For the moments\nyou make your own.",
+    "description": "A finishing touch. A new favourite.\nDiscover jewellery that speaks to your style.",
+    "cta": "Find your piece"
+  },
+  "story": {
+    "eyebrow": "HELLO, WE'RE EVA CREATIONS",
+    "heading": "Jewellery is personal.",
+    "accent": "So is your style.",
+    "description": "For the everyday and the occasions you remember.\nExplore a collection of details, and make them your own."
+  }
+}

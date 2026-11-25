@@ -1,0 +1,9 @@
+export type Money = { amount: string; currencyCode: string };
+export type PublicCart = Omit<Cart, 'id' | 'checkoutUrl'>;
+export type Photo = { url: string; alt: string; width: number; height: number };
+export type Variant = { id: string; title: string; availableForSale: boolean; price: Money; compareAtPrice: Money | null; selectedOptions: { name: string; value: string }[] };
+export type CatalogueOption = { id: string; label: string; price: Money | null; dimensions: string | null; categoryId: string; csvRow: number };
+export type Product = { id: string; handle: string; title: string; categoryIds: string[]; images: Photo[]; description: string; material: string | null; dimensions: string | null; price: Money | null; compareAtPrice: Money | null; variants: Variant[]; available: boolean | null; source: 'local' | 'shopify'; identityStatus: string; shopifyProductId: string | null; shopifyHandle: string | null; createdAt: string; designGroupId?: string; searchAliases?: string[]; catalogueOptions?: CatalogueOption[]; componentStatus?: 'pending' | 'options'; availabilityStatus?: 'sold_out' | 'unconfirmed'; catalogueStatus?: string };
+export type Category = { id: string; name: string; slug: string; image: Photo; productIds: string[]; shopifyHandle: string | null };
+export type Catalogue = { categories: Category[]; products: Product[]; mode: 'local' | 'shopify'; notice?: string };
+export type Cart = { id: string; checkoutUrl: string; totalQuantity: number; cost: { subtotalAmount: Money; totalAmount: Money }; lines: { nodes: { id: string; quantity: number; cost: { totalAmount: Money }; merchandise: { id: string; title: string; price: Money; image: { url: string; altText: string | null } | null; product: { title: string; handle: string } } }[] } };

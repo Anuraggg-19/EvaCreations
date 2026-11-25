@@ -1,0 +1,1 @@
+export default function robots(){return {rules:{userAgent:'*',...(process.env.COMMERCE_PROVIDER==='shopify'?{allow:'/',disallow:['/api/','/account','/cart','/wishlist','/search']}:{disallow:'/'})},sitemap:process.env.COMMERCE_PROVIDER==='shopify'?`${process.env.SITE_URL}/sitemap.xml`:undefined};}

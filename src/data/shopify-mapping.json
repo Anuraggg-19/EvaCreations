@@ -1,0 +1,16 @@
+{
+  "store": "evacreations-store.myshopify.com",
+  "collections": {
+    "earrings": null,
+    "necklaces": null,
+    "other": "test_collection",
+    "rings": null,
+    "pendants": null,
+    "anklets": null,
+    "jewellery-sets": null,
+    "pendant-necklaces": null,
+    "toe-rings": null,
+    "mangalsutra": null
+  },
+  "products": {}
+}
