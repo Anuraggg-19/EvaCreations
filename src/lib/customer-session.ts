@@ -16,7 +16,7 @@ export function clearAccountCookies(response: NextResponse) {
 }
 export async function saveOAuth(value: OAuthState) {
   const id = randomBytes(32).toString('base64url');
-  await redis('SET', storeKey('oauth', id), seal(value), 'EX', 600, 'NX');
+  if (await redis('SET', storeKey('oauth', id), seal(value), 'EX', 600, 'NX') !== 'OK') throw new Error('Sign-in could not be started.');
   return id;
 }
 export async function consumeOAuth(id: string): Promise<OAuthState> {
@@ -29,7 +29,7 @@ export async function consumeOAuth(id: string): Promise<OAuthState> {
 }
 export async function createSession(value: Tokens & {sub: string; id_token: string}) {
   const id = randomBytes(32).toString('base64url');
-  await redis('SET', storeKey('session', id), seal({...value, absolute_expires: Date.now() + absoluteSeconds * 1000}), 'EX', idleSeconds, 'NX');
+  if (await redis('SET', storeKey('session', id), seal({...value, absolute_expires: Date.now() + absoluteSeconds * 1000}), 'EX', idleSeconds, 'NX') !== 'OK') throw new Error('Account session could not be saved.');
   return id;
 }
 export async function destroySession(id?: string) {
@@ -45,6 +45,14 @@ function decode(raw: string | null) {
   return value;
 }
 const ttl = (session: Session) => Math.max(1, Math.min(idleSeconds, Math.floor((session.absolute_expires - Date.now()) / 1000)));
+/** Expiry permits guest shopping; infrastructure failures must still fail closed. */
+export async function optionalSession(req: NextRequest) {
+  try { return {session: await readSession(req), expired: false}; }
+  catch (error) {
+    if (error instanceof SessionExpired) return {session: null, expired: true};
+    throw error;
+  }
+}
 export async function readSession(req: NextRequest): Promise<Session | null> {
   const id = req.cookies.get(sessionCookie)?.value;
   if (!id) return null;
