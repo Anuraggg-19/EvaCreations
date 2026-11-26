@@ -33,3 +33,6 @@ footer{background:#541426;color:#eddfd9;padding:65px 5% 0}.footer-grid{max-width
 .sold-out-label { font-size: .75rem; white-space: nowrap; }
 .product-detail > .gallery, .product-detail > .detail-copy { min-width: 0; max-width: 100%; }
 .gallery-thumbs { max-width: 100%; }
+
+/* Optional customer accounts */
+.account-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:24px}.empty-state .account-actions{justify-content:center}.account-optional{font-size:12px;color:var(--muted);margin-top:24px}.account-status{position:absolute;width:7px;height:7px;right:7px;top:7px;border-radius:50%;background:currentColor}.header-actions .account-icon{position:relative;display:inline-flex}
