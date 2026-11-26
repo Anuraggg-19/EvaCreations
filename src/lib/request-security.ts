@@ -37,8 +37,8 @@ export function buyerIp(req: Request) {
   if (!ip || !isIP(ip)) throw new RequestError('A valid buyer IP is required.', 400);
   return ip;
 }
-export async function limitRequest(req: NextRequest, route: string, max = 60) {
-  if (process.env.COMMERCE_PROVIDER !== 'shopify') return;
+export async function limitRequest(req: NextRequest, route: string, max = 60, required = false) {
+  if (!required && process.env.COMMERCE_PROVIDER !== 'shopify') return;
   const identity = buyerIp(req) || 'shared-unconfigured-ingress';
   const key = storeKey('rate', `${route}:${identity}:${Math.floor(Date.now()/60000)}`);
   const count = await redis<number>('EVAL', "local n=redis.call('INCR',KEYS[1]); if n==1 then redis.call('EXPIRE',KEYS[1],120) end; return n", 1, key);
