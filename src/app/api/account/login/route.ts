@@ -6,7 +6,8 @@ import { limitRequest, privateResponse } from '@/lib/request-security';
 export async function GET(req: NextRequest) {
   try {
     if (!accountConfigured()) return privateResponse(NextResponse.redirect(new URL('/account?status=unavailable', siteOrigin())));
-    await limitRequest(req, 'login', 15);
+    // Authentication remains protected even while the catalogue is in local preview mode.
+    await limitRequest(req, 'login', 15, true);
     const config = await discovery(), state = randomBytes(32).toString('base64url'), nonce = randomBytes(32).toString('base64url'), verifier = randomBytes(48).toString('base64url');
     const redirect = siteOrigin() + '/api/account/callback';
     const url = new URL(config.authorization_endpoint);
