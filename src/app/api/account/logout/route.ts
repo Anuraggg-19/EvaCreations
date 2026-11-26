@@ -10,7 +10,9 @@ export async function POST(req: NextRequest) {
     if (session) {
       try {target = new URL((await discovery()).end_session_endpoint); target.searchParams.set('id_token_hint', session.id_token); target.searchParams.set('post_logout_redirect_uri', siteOrigin()+'/account');} catch { /* The local session has already been revoked. */ }
     }
-    const response = NextResponse.redirect(target,303); clearAccountCookies(response);
+    const response = req.headers.get('accept')?.includes('application/json')
+      ? NextResponse.json({url: target.toString()}) : NextResponse.redirect(target,303);
+    clearAccountCookies(response);
     // Discard the account-linked cart so another customer never inherits its checkout.
     response.cookies.delete('eva_cart');
     return privateResponse(response);
