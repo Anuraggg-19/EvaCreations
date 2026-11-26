@@ -1,11 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { accountConfigured, discovery, SessionExpired } from '@/lib/customer-account';
-import { clearAccountCookies, readSession } from '@/lib/customer-session';
+import { clearAccountCookies, readSession, sessionCookie } from '@/lib/customer-session';
 import { failure, limitRequest, privateResponse, RequestError } from '@/lib/request-security';
 export async function GET(req: NextRequest) {
   if (!accountConfigured()) return privateResponse(NextResponse.json({configured:false, customer:null}));
+  if (!req.cookies.get(sessionCookie)?.value) return privateResponse(NextResponse.json({configured:true, customer:null}));
   try {
-    await limitRequest(req, 'account');
+    await limitRequest(req, 'account', 60, true);
     const session = await readSession(req);
     if (!session) return privateResponse(NextResponse.json({configured:true, customer:null}));
     const cursor = req.nextUrl.searchParams.get('after');
