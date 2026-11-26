@@ -1,8 +1,7 @@
 import { NextRequest } from 'next/server';
 import { fetchCart, isShopify, mutateCart, identifyCart } from '@/lib/shopify';
 import { cartCookie, cartResponse } from '@/lib/cart-response';
-import { clearAccountCookies, readSession } from '@/lib/customer-session';
-import { SessionExpired } from '@/lib/customer-account';
+import { clearAccountCookies, optionalSession } from '@/lib/customer-session';
 import { buyerIp, failure, limitRequest, readJson, RequestError, sameOrigin } from '@/lib/request-security';
 export async function GET(req: NextRequest) {
   if (!isShopify()) return cartResponse(null);
@@ -23,15 +22,16 @@ export async function POST(req: NextRequest) {
     if(typeof action!=='string'||!['add','update','remove'].includes(action)||typeof quantity!=='number'||!Number.isInteger(quantity)||quantity<1||quantity>99)throw new RequestError('Choose a valid bag action and quantity from 1 to 99.');
     if(action==='add'&&(typeof merchandiseId!=='string'||!/^gid:\/\/shopify\/ProductVariant\/\d+$/.test(merchandiseId)))throw new RequestError('Choose an available product option.');
     if(action!=='add'&&(typeof lineId!=='string'||!lineId.startsWith('gid://shopify/CartLine/')))throw new RequestError('Invalid bag item.');
-    const ip=buyerIp(req), session=await readSession(req);
+    const ip=buyerIp(req), {session,expired}=await optionalSession(req);
     let id=req.cookies.get(cartCookie)?.value||null;
     if(id&&!(await fetchCart(id,ip)))id=null;
     if(!id&&action!=='add'){const response=failure(new RequestError('Your bag expired. Please add your pieces again.',409));response.cookies.delete(cartCookie);return response;}
     if(id)await identifyCart(id,session?.access_token||null,ip);
     const cart=await mutateCart(action,id,merchandiseId as string|undefined,lineId as string|undefined,quantity,ip,session?.access_token);
-    return cartResponse(cart,cart.id);
+    const response=cartResponse(cart,cart.id);
+    if(expired)clearAccountCookies(response);
+    return response;
   }catch(error){
-    if(error instanceof SessionExpired){const response=failure(new RequestError('Please sign in again.',401));clearAccountCookies(response);return response;}
     return failure(error,'Your bag could not be updated. Check availability and try again.');
   }
 }
