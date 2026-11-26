@@ -2,10 +2,9 @@ import 'server-only';
 import { createCipheriv, createDecipheriv, createHash, randomBytes } from 'node:crypto';
 import { createRemoteJWKSet, jwtVerify } from 'jose';
 import { apiVersion, shopDomain } from './commerce-config';
-import { sharedStoreConfigured } from './shared-store';
 export { siteOrigin } from './commerce-config';
+export { accountConfigured } from './account-config';
 
-export const accountConfigured = () => !!(process.env.SHOPIFY_CUSTOMER_ACCOUNT_CLIENT_ID && process.env.SHOPIFY_CUSTOMER_ACCOUNT_CLIENT_SECRET && (process.env.SESSION_SECRET?.length || 0) >= 32 && process.env.SHOPIFY_STORE_DOMAIN && sharedStoreConfigured());
 export type Tokens = {access_token: string; refresh_token?: string; expires_at: number};
 export class SessionExpired extends Error {}
 function key() {
