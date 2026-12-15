@@ -31,7 +31,10 @@ export async function discovery(): Promise<Discovery> {
   if (cached?.key === cacheKey && cached.expires > Date.now()) return cached.data;
   const options = {cache: 'no-store' as const, redirect: 'error' as const, signal: AbortSignal.timeout(10000)};
   const [oidcResponse, apiResponse] = await Promise.all([fetch('https://' + domain + '/.well-known/openid-configuration', options), fetch('https://' + domain + '/.well-known/customer-account-api', options)]);
-  if (!oidcResponse.ok || !apiResponse.ok) throw new Error('Customer accounts are temporarily unavailable.');
+  if (!oidcResponse.ok || !apiResponse.ok) {
+    console.error('[shopify] account discovery', oidcResponse.status, apiResponse.status);
+    throw new Error('Customer accounts are temporarily unavailable.');
+  }
   const oidc = await oidcResponse.json(), api = await apiResponse.json();
   const data: Discovery = {...oidc, graphql_api: api.graphql_api};
   for (const field of ['authorization_endpoint', 'token_endpoint', 'end_session_endpoint', 'jwks_uri', 'issuer', 'graphql_api'] as const) {
@@ -53,6 +56,7 @@ export async function tokenRequest(endpoint: string, body: Record<string, string
     body: new URLSearchParams({...body, client_id: id})});
   const data = await response.json();
   if (!response.ok) {
+    console.error('[shopify] account token', response.status, /^[a-z_]{1,40}$/.test(data.error ?? '') ? data.error : 'unknown');
     if (data.error === 'invalid_grant') throw new SessionExpired('Please sign in again.');
     throw new Error('Customer accounts are temporarily unavailable.');
   }
