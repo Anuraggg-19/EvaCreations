@@ -1,5 +1,5 @@
 {
-  "store": "evacreations-store.myshopify.com",
+  "store": "jbd5yg-sb.myshopify.com",
   "collections": {
     "earrings": "earrings",
     "rings": "rings",
@@ -10,5 +10,611 @@
     "toe-rings": "toe-rings",
     "mangalsutra": "mangalsutra"
   },
-  "products": {}
+  "products": {
+    "00aa02ee-7b94-40d7-80e0-5808108f485e": {
+      "id": "gid://shopify/Product/15762961268949",
+      "handle": "daisy-crown",
+      "designGroupId": "JWL-041"
+    },
+    "046246df-d334-4028-82c6-86e6e93a4339": {
+      "id": "gid://shopify/Product/15762931613909",
+      "handle": "three-little-shells",
+      "designGroupId": "JWL-112"
+    },
+    "0586f460-0d73-4089-a6ac-61c7212ac9e8": {
+      "id": "gid://shopify/Product/15762861621461",
+      "handle": "midnight-constellation",
+      "designGroupId": "JWL-101"
+    },
+    "06f81dd2-0ca9-40c9-86d4-d930c7e1c1ae": {
+      "id": "gid://shopify/Product/15762968969429",
+      "handle": "fine-pleat",
+      "designGroupId": "JWL-069"
+    },
+    "09cd9f76-7b08-485b-82e1-9b4dcda3125b": {
+      "id": "gid://shopify/Product/15762875777237",
+      "handle": "fuchsia-rosette",
+      "designGroupId": "JWL-008"
+    },
+    "0ab919b5-493a-40a6-baa4-8db34b228542": {
+      "id": "gid://shopify/Product/15762966413525",
+      "handle": "wishing-heart",
+      "designGroupId": "JWL-030"
+    },
+    "0abef41b-5b4f-4df6-8aa3-4f632f1c1a8d": {
+      "id": "gid://shopify/Product/15762964840661",
+      "handle": "first-light-solitaire",
+      "designGroupId": "JWL-047"
+    },
+    "0b6cbc45-058d-403b-bbb6-6ad48e408a4d": {
+      "id": "gid://shopify/Product/15762962088149",
+      "handle": "bud-and-leaf",
+      "designGroupId": "JWL-043"
+    },
+    "100040cd-699b-426d-b81c-3a8e1336dd52": {
+      "id": "gid://shopify/Product/15762966085845",
+      "handle": "daisy-and-sweetheart",
+      "designGroupId": "JWL-097"
+    },
+    "104a02c2-e53e-41ed-84c7-6bc019c860f6": {
+      "id": "gid://shopify/Product/15762969002197",
+      "handle": "rolling-surf",
+      "designGroupId": "JWL-070"
+    },
+    "10b04fd2-20c1-4abc-a7cd-e938802b6505": {
+      "id": "gid://shopify/Product/15762955141333",
+      "handle": "crescent-tiara",
+      "designGroupId": "JWL-120"
+    },
+    "115ba58a-aa8d-4926-964c-47899da8f32f": {
+      "id": "gid://shopify/Product/15764812038357",
+      "handle": "four-petal-gleam",
+      "designGroupId": "JWL-088"
+    },
+    "12fc33c7-2cfc-4126-a7cb-a63bb92f1dcf": {
+      "id": "gid://shopify/Product/15764811776213",
+      "handle": "starlit-marquise",
+      "designGroupId": "JWL-083"
+    },
+    "1405e546-862d-4399-9d3b-0de3f6cb52e0": {
+      "id": "gid://shopify/Product/15762964676821",
+      "handle": "wildflower-vine",
+      "designGroupId": "JWL-040"
+    },
+    "1526d989-6b28-4f56-aac0-70c5df198e26": {
+      "id": "gid://shopify/Product/15762964938965",
+      "handle": "gentle-embrace",
+      "designGroupId": "JWL-054"
+    },
+    "1d400890-bf54-4a5b-9f27-9485b29ca52d": {
+      "id": "gid://shopify/Product/15762932596949",
+      "handle": "three-starflowers",
+      "designGroupId": "JWL-104"
+    },
+    "2002ecff-034b-46aa-9cf6-fe7327621438": {
+      "id": "gid://shopify/Product/15764810629333",
+      "handle": "triple-horizon",
+      "designGroupId": "JWL-063"
+    },
+    "20a6243f-998d-4a91-aeea-74e419671557": {
+      "id": "gid://shopify/Product/15762957828309",
+      "handle": "marigold-heirloom",
+      "designGroupId": "JWL-057"
+    },
+    "21b13e52-ba42-4796-b64e-13ba3c065a79": {
+      "id": "gid://shopify/Product/15762965889237",
+      "handle": "ripple-hoops",
+      "designGroupId": "JWL-028"
+    },
+    "256dd7cb-0e7b-4b82-91f2-09c52d4aadee": {
+      "id": "gid://shopify/Product/15762860933333",
+      "handle": "lunar-twist",
+      "designGroupId": "JWL-100"
+    },
+    "272870fd-60a4-4931-96e3-d1a549950e64": {
+      "id": "gid://shopify/Product/15762965004501",
+      "handle": "heartstrings",
+      "designGroupId": "JWL-091"
+    },
+    "273061f5-a1a9-4257-b499-20c244dcdab4": {
+      "id": "gid://shopify/Product/15762965692629",
+      "handle": "oval-arabesque",
+      "designGroupId": "JWL-053"
+    },
+    "29a05992-065e-4bc6-9682-24ee97c205af": {
+      "id": "gid://shopify/Product/15762966544597",
+      "handle": "offset-orbit",
+      "designGroupId": "JWL-058"
+    },
+    "2aa3d3b7-c3a6-43e2-93e2-4da12bd4fafd": {
+      "id": "gid://shopify/Product/15762952650965",
+      "handle": "evening-halo",
+      "designGroupId": "JWL-123"
+    },
+    "307ebe87-7254-4b3c-a0a6-bb43543d0f45": {
+      "id": "gid://shopify/Product/15762922864853",
+      "handle": "woven-square",
+      "designGroupId": "JWL-111"
+    },
+    "3255fc1f-e564-4f1c-ac8b-9fd869510953": {
+      "id": "gid://shopify/Product/15762964349141",
+      "handle": "dancing-butterflies",
+      "designGroupId": "JWL-038"
+    },
+    "341a0153-62ec-4326-857b-71d665e9d8a1": {
+      "id": "gid://shopify/Product/15762941935829",
+      "handle": "heart-of-the-garden",
+      "designGroupId": "JWL-116"
+    },
+    "353946ec-b86d-452d-b28d-c139b946c842": {
+      "id": "gid://shopify/Product/15762931974357",
+      "handle": "evening-kite",
+      "designGroupId": "JWL-113"
+    },
+    "38fa0985-53d9-4be3-8e6f-32b37dd0619f": {
+      "id": "gid://shopify/Product/15762947932373",
+      "handle": "lucky-horseshoe",
+      "designGroupId": "JWL-118"
+    },
+    "3af65106-931c-4cbb-bf51-e5c0ce944522": {
+      "id": "gid://shopify/Product/15764811808981",
+      "handle": "crescent-ember",
+      "designGroupId": "JWL-089"
+    },
+    "3bc802ff-eb7d-4562-960b-fbc9d1496657": {
+      "id": "gid://shopify/Product/15762877284565",
+      "handle": "pomegranate-blossom",
+      "designGroupId": "JWL-009"
+    },
+    "3d118dcf-c4b4-4873-b66d-30fca2ffd21c": {
+      "id": "gid://shopify/Product/15764810465493",
+      "handle": "sailors-star",
+      "designGroupId": "JWL-073"
+    },
+    "40715c05-a5a8-4057-bfa1-3816f58e15ed": {
+      "id": "gid://shopify/Product/15762890948821",
+      "handle": "feather-cascade",
+      "designGroupId": "JWL-013"
+    },
+    "40dc9b2d-6405-4d07-bd41-eaa27e977cb3": {
+      "id": "gid://shopify/Product/15764810825941",
+      "handle": "mermaid-scales",
+      "designGroupId": "JWL-065"
+    },
+    "42f6b3d0-128f-4936-aff1-12fb4821bbe8": {
+      "id": "gid://shopify/Product/15764811579605",
+      "handle": "basketweave",
+      "designGroupId": "JWL-078"
+    },
+    "48e62acc-e95b-45b4-b30a-9cd3b54a2f07": {
+      "id": "gid://shopify/Product/15762916802773",
+      "handle": "gilded-flame",
+      "designGroupId": "JWL-025"
+    },
+    "492df2c6-88ee-4f1a-9d56-17cd920ff49a": {
+      "id": "gid://shopify/Product/15762964545749",
+      "handle": "berry-blossom",
+      "designGroupId": "JWL-039"
+    },
+    "4ca955f7-3814-42a5-b3be-63eb70078350": {
+      "id": "gid://shopify/Product/15762944524501",
+      "handle": "crescent-crest",
+      "designGroupId": "JWL-117"
+    },
+    "5409b4e1-eefb-45dd-b83d-404d19302927": {
+      "id": "gid://shopify/Product/15762866241749",
+      "handle": "ivory-comet",
+      "designGroupId": "JWL-002"
+    },
+    "54e85391-45a2-474c-acde-3218ce98052b": {
+      "id": "gid://shopify/Product/15762957598933",
+      "handle": "river-minnow",
+      "designGroupId": "JWL-033"
+    },
+    "5760b381-d553-4945-8dd1-ff0fed4ab5b3": {
+      "id": "gid://shopify/Product/15764810858709",
+      "handle": "beaded-promenade",
+      "designGroupId": "JWL-066"
+    },
+    "57c8a2af-5bf4-4573-a0b4-ba880ba6396e": {
+      "id": "gid://shopify/Product/15762957336789",
+      "handle": "looking-glass",
+      "designGroupId": "JWL-121"
+    },
+    "581e7183-20ed-49d4-b318-2264f559bd54": {
+      "id": "gid://shopify/Product/15762882134229",
+      "handle": "lotus-crescent",
+      "designGroupId": "JWL-010"
+    },
+    "598e29bf-d604-45b5-ad5b-ebcf06fa005d": {
+      "id": "gid://shopify/Product/15762908283093",
+      "handle": "starlit-window",
+      "designGroupId": "JWL-020"
+    },
+    "5e06000d-9be1-4917-8c82-efe242d715f4": {
+      "id": "gid://shopify/Product/15762959990997",
+      "handle": "little-conch",
+      "designGroupId": "JWL-001"
+    },
+    "61d9bd9b-f697-4581-8369-9a2130001344": {
+      "id": "gid://shopify/Product/15762909626581",
+      "handle": "spring-raindrop",
+      "designGroupId": "JWL-021"
+    },
+    "6607c15e-407f-4718-ac4b-5b1e1f7c56d8": {
+      "id": "gid://shopify/Product/15762937512149",
+      "handle": "twin-kites",
+      "designGroupId": "JWL-107"
+    },
+    "68913d3d-8c06-4d04-8762-a2b91d81f746": {
+      "id": "gid://shopify/Product/15762860671189",
+      "handle": "golden-scroll",
+      "designGroupId": "JWL-099"
+    },
+    "696f45fd-c0ef-4b76-be13-d8e2f76da144": {
+      "id": "gid://shopify/Product/15762950389973",
+      "handle": "midnight-fan",
+      "designGroupId": "JWL-115"
+    },
+    "6972739d-66e8-4e61-a8c8-89233fb7428c": {
+      "id": "gid://shopify/Product/15762906087637",
+      "handle": "moonlit-medallion",
+      "designGroupId": "JWL-019"
+    },
+    "6b950b4f-766e-4fec-9f02-fd250e5b809d": {
+      "id": "gid://shopify/Product/15764810563797",
+      "handle": "moon-craters",
+      "designGroupId": "JWL-074"
+    },
+    "6d0fbee9-d746-44b8-8193-ad700595251b": {
+      "id": "gid://shopify/Product/15762961727701",
+      "handle": "double-bar",
+      "designGroupId": "JWL-042"
+    },
+    "6daf5655-72ba-42f2-bb56-686ba969d081": {
+      "id": "gid://shopify/Product/15764811874517",
+      "handle": "ribbon-tide",
+      "designGroupId": "JWL-090"
+    },
+    "6dd92b0d-1465-4f41-ae67-28fa5f22dbdb": {
+      "id": "gid://shopify/Product/15762966216917",
+      "handle": "filigree-tide",
+      "designGroupId": "JWL-059"
+    },
+    "6e1dca75-b638-4184-9d93-8d99901df708": {
+      "id": "gid://shopify/Product/15762894160085",
+      "handle": "lagoon-hibiscus",
+      "designGroupId": "JWL-014"
+    },
+    "6eb8a819-5d25-4050-9f6f-5fdc00da4c7a": {
+      "id": "gid://shopify/Product/15762964873429",
+      "handle": "woven-eye",
+      "designGroupId": "JWL-048"
+    },
+    "6f78ab70-1bd2-4f22-b6aa-57023fa00042": {
+      "id": "gid://shopify/Product/15762966282453",
+      "handle": "threefold-twist",
+      "designGroupId": "JWL-060"
+    },
+    "70e077a5-645d-4d88-bc74-e3d741884ac3": {
+      "id": "gid://shopify/Product/15762966511829",
+      "handle": "ember-diya",
+      "designGroupId": "JWL-031"
+    },
+    "78e68180-49a7-432d-a5f8-bc9f1db0189d": {
+      "id": "gid://shopify/Product/15762965463253",
+      "handle": "cradled-star",
+      "designGroupId": "JWL-050"
+    },
+    "7a778db6-9120-43a7-804d-000f48b98907": {
+      "id": "gid://shopify/Product/15762865193173",
+      "handle": "parallel-lines",
+      "designGroupId": "JWL-032"
+    },
+    "7b4ad6ae-1303-4fab-991f-cb6f5dd03774": {
+      "id": "gid://shopify/Product/15762964283605",
+      "handle": "butterfly-moon",
+      "designGroupId": "JWL-037"
+    },
+    "7e9443f2-b469-4f78-be19-f36a2c637d4d": {
+      "id": "gid://shopify/Product/15762954387669",
+      "handle": "starlit-square",
+      "designGroupId": "JWL-056"
+    },
+    "7ed32faf-208d-40ec-9dee-ec57eb2ee839": {
+      "id": "gid://shopify/Product/15762965266645",
+      "handle": "breaking-wave",
+      "designGroupId": "JWL-095"
+    },
+    "82e1d204-48b5-414c-bfb6-b0e4bc0563ac": {
+      "id": "gid://shopify/Product/15762966053077",
+      "handle": "budding-branch",
+      "designGroupId": "JWL-096"
+    },
+    "86662b5f-3aeb-4492-93cd-bcc8f4fa8a2b": {
+      "id": "gid://shopify/Product/15764811186389",
+      "handle": "harbour-rope",
+      "designGroupId": "JWL-081"
+    },
+    "86eb11a2-8a9f-41f8-a464-6c7466796bd1": {
+      "id": "gid://shopify/Product/15762912575701",
+      "handle": "pearl-lace",
+      "designGroupId": "JWL-023"
+    },
+    "88a46ca8-b04f-45c6-8607-b3912b2d1c1a": {
+      "id": "gid://shopify/Product/15764811284693",
+      "handle": "shadow-daisy",
+      "designGroupId": "JWL-082"
+    },
+    "8b4008ba-547f-4ec3-8a1e-1b4c45c6700f": {
+      "id": "gid://shopify/Product/15762965070037",
+      "handle": "braided-raindrops",
+      "designGroupId": "JWL-092"
+    },
+    "8e6c6250-ada7-49fb-afa1-be95b39c64ff": {
+      "id": "gid://shopify/Product/15762868994261",
+      "handle": "ribbon-knot",
+      "designGroupId": "JWL-003"
+    },
+    "93875bb1-901c-4de7-9e1d-6513d5d60214": {
+      "id": "gid://shopify/Product/15762939838677",
+      "handle": "daisy-fringe",
+      "designGroupId": "JWL-108"
+    },
+    "959bf9e2-a9f5-4aae-9628-f24c9a2fadb4": {
+      "id": "gid://shopify/Product/15762951995605",
+      "handle": "elephant-courtyard",
+      "designGroupId": "JWL-122"
+    },
+    "96291576-9072-419d-a6f3-e74bd6904ace": {
+      "id": "gid://shopify/Product/15762965332181",
+      "handle": "knotted-gleam",
+      "designGroupId": "JWL-049"
+    },
+    "97aa8a08-ea4c-4b32-bec1-38a0c6e8be63": {
+      "id": "gid://shopify/Product/15762964775125",
+      "handle": "willow-sprig",
+      "designGroupId": "JWL-046"
+    },
+    "99f8fd14-02ae-46c5-b3da-03f6fc699b08": {
+      "id": "gid://shopify/Product/15764811940053",
+      "handle": "petite-bow",
+      "designGroupId": "JWL-087"
+    },
+    "9adb2ec9-fbe3-476d-a657-78caa83067c1": {
+      "id": "gid://shopify/Product/15764811514069",
+      "handle": "twin-ridgeline",
+      "designGroupId": "JWL-077"
+    },
+    "9d7fbc0b-a262-4edd-ba52-40779f1ce669": {
+      "id": "gid://shopify/Product/15762964250837",
+      "handle": "wishbone-solitaire",
+      "designGroupId": "JWL-045"
+    },
+    "9f1c06bf-b8ff-4acf-a3ec-136439828ce9": {
+      "id": "gid://shopify/Product/15762933121237",
+      "handle": "starlight-link",
+      "designGroupId": "JWL-034"
+    },
+    "a1be2ada-6856-4470-b57c-f837a756efd1": {
+      "id": "gid://shopify/Product/15764810957013",
+      "handle": "diamond-trellis",
+      "designGroupId": "JWL-067"
+    },
+    "a6a28ce1-7382-4eea-9abe-1e955415c7cd": {
+      "id": "gid://shopify/Product/15764811022549",
+      "handle": "forked-lightning",
+      "designGroupId": "JWL-079"
+    },
+    "a816022e-de5d-4790-94b6-d544052bb986": {
+      "id": "gid://shopify/Product/15762870337749",
+      "handle": "scarlet-and-sage",
+      "designGroupId": "JWL-004"
+    },
+    "aa93e17e-025d-45a0-b20c-b59f1d9d5b15": {
+      "id": "gid://shopify/Product/15762888360149",
+      "handle": "nautilus-curl",
+      "designGroupId": "JWL-012"
+    },
+    "aacfc340-9ae9-46c0-ba35-f147001e92d0": {
+      "id": "gid://shopify/Product/15762864144597",
+      "handle": "dewdrop-crescent",
+      "designGroupId": "JWL-103"
+    },
+    "ac003358-2df5-4751-8209-1e3b3d6657ab": {
+      "id": "gid://shopify/Product/15762933383381",
+      "handle": "spun-bobbin",
+      "designGroupId": "JWL-105"
+    },
+    "ae2dd6bd-c4e3-4791-acb6-6f27b7e83f13": {
+      "id": "gid://shopify/Product/15762966020309",
+      "handle": "linked-orbits",
+      "designGroupId": "JWL-029"
+    },
+    "b3b74e3c-b6b9-418f-9db7-b6f1e617b59b": {
+      "id": "gid://shopify/Product/15762903957717",
+      "handle": "crimson-marigold",
+      "designGroupId": "JWL-018"
+    },
+    "bec7ec61-4cc6-4772-a497-e0051100b44b": {
+      "id": "gid://shopify/Product/15762966347989",
+      "handle": "petal-kiss",
+      "designGroupId": "JWL-062"
+    },
+    "beecd83f-db84-415a-a81e-2bc80a1f379b": {
+      "id": "gid://shopify/Product/15762953142485",
+      "handle": "little-chevron",
+      "designGroupId": "JWL-124"
+    },
+    "c21e78d7-0a09-402a-b965-48f67c9ff6bd": {
+      "id": "gid://shopify/Product/15762966315221",
+      "handle": "starlit-sprig",
+      "designGroupId": "JWL-061"
+    },
+    "c3d54e69-a4e8-448e-8614-85a5ee249298": {
+      "id": "gid://shopify/Product/15762897993941",
+      "handle": "midnight-sunflower",
+      "designGroupId": "JWL-016"
+    },
+    "c49afa30-0767-4981-af95-1358ef7aaedd": {
+      "id": "gid://shopify/Product/15764810760405",
+      "handle": "primrose-curl",
+      "designGroupId": "JWL-064"
+    },
+    "c7b3572a-b66d-4690-9ce9-24a6a9482c4c": {
+      "id": "gid://shopify/Product/15764811382997",
+      "handle": "autumn-leaf-trail",
+      "designGroupId": "JWL-075"
+    },
+    "c7e3f4e9-e7ae-400c-8e4e-1fbb9b5fead6": {
+      "id": "gid://shopify/Product/15762886099157",
+      "handle": "deco-lyre",
+      "designGroupId": "JWL-011"
+    },
+    "cb57e24a-db0e-4913-a22b-820210eab87a": {
+      "id": "gid://shopify/Product/15764811612373",
+      "handle": "paisley-plume",
+      "designGroupId": "JWL-084"
+    },
+    "cbaf29c2-fc29-401a-aeaa-96601ea079dc": {
+      "id": "gid://shopify/Product/15762969034965",
+      "handle": "interlocking-loops",
+      "designGroupId": "JWL-071"
+    },
+    "d05fd899-17bc-4c60-8c52-0591c6ec9dc2": {
+      "id": "gid://shopify/Product/15764811710677",
+      "handle": "sea-and-sand",
+      "designGroupId": "JWL-086"
+    },
+    "d21d3c7e-9b3c-4994-b8fe-6123447869d0": {
+      "id": "gid://shopify/Product/15762932269269",
+      "handle": "tasselled-tile",
+      "designGroupId": "JWL-114"
+    },
+    "d34e6c95-cedc-4393-9d7c-a87218182ef4": {
+      "id": "gid://shopify/Product/15762922602709",
+      "handle": "willow-and-shell",
+      "designGroupId": "JWL-110"
+    },
+    "d8ac5ad8-c90e-4f7c-9ed9-ecb9fa7e9f30": {
+      "id": "gid://shopify/Product/15762954846421",
+      "handle": "lantern-lattice",
+      "designGroupId": "JWL-119"
+    },
+    "d8c63518-6add-4c08-8960-9d3d0f5fbe7f": {
+      "id": "gid://shopify/Product/15762953732309",
+      "handle": "three-dewdrops",
+      "designGroupId": "JWL-055"
+    },
+    "d8fd2fca-429f-4103-bab2-be61f37376f9": {
+      "id": "gid://shopify/Product/15762922307797",
+      "handle": "twin-tides",
+      "designGroupId": "JWL-109"
+    },
+    "d974e809-3b96-4ea2-b5a5-b7b5d1af1283": {
+      "id": "gid://shopify/Product/15762859950293",
+      "handle": "petal-and-heart",
+      "designGroupId": "JWL-098"
+    },
+    "df57fd25-c047-42dd-9f27-90c7fca6b6d3": {
+      "id": "gid://shopify/Product/15764810432725",
+      "handle": "scalloped-arcade",
+      "designGroupId": "JWL-072"
+    },
+    "e06590d7-941b-4633-8e4c-14725487d0d6": {
+      "id": "gid://shopify/Product/15764811677909",
+      "handle": "infinity-dewdrop",
+      "designGroupId": "JWL-085"
+    },
+    "e118e5fb-3cd4-448a-8450-438fdfe854ef": {
+      "id": "gid://shopify/Product/15762965201109",
+      "handle": "faceted-ribbon",
+      "designGroupId": "JWL-094"
+    },
+    "e25b27e7-af55-45fa-98b0-8ba9f0be1bbe": {
+      "id": "gid://shopify/Product/15764811120853",
+      "handle": "wheat-wrap",
+      "designGroupId": "JWL-080"
+    },
+    "e4d6b62b-e307-4275-a15a-e6f86a4153b4": {
+      "id": "gid://shopify/Product/15762965102805",
+      "handle": "dewdrop-twist",
+      "designGroupId": "JWL-093"
+    },
+    "e5707128-f3fc-453d-93e7-b48d9f23e6c2": {
+      "id": "gid://shopify/Product/15762963529941",
+      "handle": "mint-kites",
+      "designGroupId": "JWL-044"
+    },
+    "e80f5b56-cb36-4bfe-90ac-c4e5faa9c33f": {
+      "id": "gid://shopify/Product/15762872828117",
+      "handle": "coral-camellia",
+      "designGroupId": "JWL-005"
+    },
+    "efd567c1-2e78-43cb-a17d-05e6855edc14": {
+      "id": "gid://shopify/Product/15762966610133",
+      "handle": "dragonfly-flight",
+      "designGroupId": "JWL-068"
+    },
+    "f53895bc-822a-47a6-bb1f-1e0d02ef84d2": {
+      "id": "gid://shopify/Product/15762966184149",
+      "handle": "little-bow",
+      "designGroupId": "JWL-027"
+    },
+    "f54dd2ee-b64e-4eb7-b5fe-de8da6aa7119": {
+      "id": "gid://shopify/Product/15762851889365",
+      "handle": "scalloped-moon",
+      "designGroupId": "JWL-007"
+    },
+    "f98d0b7d-370a-45dc-a6bf-541533014ad5": {
+      "id": "gid://shopify/Product/15762911068373",
+      "handle": "blue-hour-tulips",
+      "designGroupId": "JWL-022"
+    },
+    "fac319ba-8cd2-49a3-a672-be77addd1b6c": {
+      "id": "gid://shopify/Product/15764811481301",
+      "handle": "coiled-current",
+      "designGroupId": "JWL-076"
+    },
+    "fb6c64b0-e314-4475-b28c-0a0e2f70f086": {
+      "id": "gid://shopify/Product/15762863030485",
+      "handle": "river-pebbles",
+      "designGroupId": "JWL-102"
+    },
+    "fc2ebbdc-4aea-452e-acad-e64e129f0459": {
+      "id": "gid://shopify/Product/15762914541781",
+      "handle": "forest-lantern",
+      "designGroupId": "JWL-024"
+    },
+    "fcc1e8a1-b7ed-43e6-b524-a4dad2f64ce7": {
+      "id": "gid://shopify/Product/15762896388309",
+      "handle": "sweetheart-duet",
+      "designGroupId": "JWL-015"
+    },
+    "fcc5a54a-3416-46f7-bb91-58ad7ae15df7": {
+      "id": "gid://shopify/Product/15762965627093",
+      "handle": "twilight-wings",
+      "designGroupId": "JWL-052"
+    },
+    "fd7e3c20-a345-441c-9e80-a7a8dbaae405": {
+      "id": "gid://shopify/Product/15762965528789",
+      "handle": "four-of-hearts",
+      "designGroupId": "JWL-051"
+    },
+    "fe67a373-cecf-47ce-a227-f7797b1b1a63": {
+      "id": "gid://shopify/Product/15762900353237",
+      "handle": "palace-arch",
+      "designGroupId": "JWL-017"
+    },
+    "ff8741ef-18b1-4763-8b1e-e99170c6c18a": {
+      "id": "gid://shopify/Product/15762921947349",
+      "handle": "blossom-chimes",
+      "designGroupId": "JWL-026"
+    },
+    "ff9f0c42-bc81-48de-a88a-dcd6bbd91808": {
+      "id": "gid://shopify/Product/15762935087317",
+      "handle": "paisley-spindle",
+      "designGroupId": "JWL-106"
+    }
+  }
 }
