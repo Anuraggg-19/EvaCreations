@@ -20,9 +20,20 @@ export async function graphql<T>(query: string, variables: Record<string, unknow
       ...(buyerIp ? { 'Shopify-Storefront-Buyer-IP': buyerIp } : {}) },
     body: JSON.stringify({ query, variables }),
   });
-  if (!response.ok) throw new Error('The shop is temporarily unavailable. Please try again.');
+  const operation = /(?:query|mutation)\s+(\w+)/.exec(query)?.[1] || 'anonymous';
+  if (!response.ok) {
+    console.error('[shopify]', operation, 'HTTP', response.status);
+    throw new Error('The shop is temporarily unavailable. Please try again.');
+  }
   const result = await response.json();
-  if (result.errors?.length || !result.data) throw new Error('The shop could not complete this request. Please try again.');
+  if (result.errors?.length || !result.data) {
+    const codes = result.errors?.map((e: {extensions?: {code?: string}}) => {
+      const code = e.extensions?.code || '';
+      return /^[A-Z_]{1,64}$/.test(code) ? code : 'GRAPHQL_ERROR';
+    });
+    console.error('[shopify]', operation, response.status, codes);
+    throw new Error('The shop could not complete this request. Please try again.');
+  }
   return result.data as T;
 }
 export const productFields = `id handle title description createdAt availableForSale
