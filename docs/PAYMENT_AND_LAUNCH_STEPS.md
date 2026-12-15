@@ -16,11 +16,11 @@ Written for the store owner. Everything in sections 1–5 is done in **Shopify a
 ## 1. Payments: Settings → Payments
 The page currently shows **no provider chosen**, and PayPal is "Inactive".
 
-1. Create a **Razorpay account** at razorpay.com and finish its business verification (KYC: PAN, bank account, business details). This usually takes a few days and is done by the client, not by us.
+1. Create a **Razorpay account** at razorpay.com and finish its business verification (KYC: PAN, bank account, business details). This usually takes a few days and is done by you, the store owner.
 2. In Shopify: **Settings → Payments → Choose a provider**. Search for **Razorpay** and select it. If it isn't in the list, look under **Settings → Apps and sales channels** for the Razorpay app, or ask Shopify Support which gateways are available for your store.
 3. Enter the Razorpay keys when Shopify asks. Use **test keys first**.
 4. Keep the payment methods you want (UPI, cards, netbanking, wallets). Save.
-5. Shopify adds a **2% fee** on orders paid through third-party providers on the Basic plan, as the Payments page says. Razorpay charges its own fee on top. Tell the client so the prices are set with this in mind.
+5. Shopify adds a **2% fee** on orders paid through third-party providers on the Basic plan, as the Payments page says. Razorpay charges its own fee on top. Keep this in mind when setting your prices.
 6. Optional: a **Manual payment method** such as Cash on Delivery, under "Manual payment methods". Decide whether to offer it.
 7. Optional: **Payment capture method** (Settings → Payments): choose whether payment is taken at once ("automatically") or after you approve the order.
 
