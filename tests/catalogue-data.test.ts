@@ -64,11 +64,8 @@ test('every category has a collection handle and nothing extra is mapped', () =>
 });
 test('aliases only point at real products', () => {
   const ids = new Set(products.map(p => p.id)), handles = new Set(products.map(p => p.handle));
-  // Known: legacy aliases whose target product is no longer in the catalogue (present since the first commit).
-  // Old links to them 404 and matching saved-wishlist entries are dropped. Harmless, but the set must not grow.
-  const gone = new Set(['5a4c7167-7292-4578-a365-939c7c6e4bf7', '5603ceba-226c-4d37-845b-7d7045c8b8bc']);
-  for (const target of Object.values(aliases.productIds)) assert.ok(ids.has(target as string) || gone.has(target as string), `dangling alias target ${target}`);
-  for (const target of Object.values(aliases.handles)) assert.ok(handles.has(target as string) || gone.has((target as string).replace('catalogue-', '')), `dangling handle target ${target}`);
+  for (const target of Object.values(aliases.productIds)) assert.ok(ids.has(target as string), `dangling alias target ${target}`);
+  for (const target of Object.values(aliases.handles)) assert.ok(handles.has(target as string), `dangling handle target ${target}`);
 });
 test('merchandising references real products', () => {
   const ids = new Set(products.map(p => p.id));

@@ -92,6 +92,21 @@ test('search handles short, long and hostile queries', async () => {
   const r = await GET(new NextRequest(SITE + '/api/search?q=' + encodeURIComponent('x'.repeat(500) + '"} OR {"'))); assert.equal(r.status, 200); assert.ok(seen.length <= 100);
   shopify = () => ({ status: 500, body: {} }); assert.equal((await GET(new NextRequest(SITE + '/api/search?q=ring'))).status, 503);
 });
+test('search returns only the fields the dropdown needs, in local and Shopify mode', async () => {
+  const { GET } = await import('../src/app/api/search/route');
+  const check = async () => {
+    const r = await GET(new NextRequest(SITE + '/api/search?q=moon')); assert.equal(r.status, 200);
+    const { products } = await r.json(); assert.ok(products.length > 0);
+    for (const p of products) { for (const k of Object.keys(p)) assert.ok(['availabilityStatus', 'handle', 'id', 'images', 'price', 'title'].includes(k), `unexpected field ${k}`); for (const k of ['handle', 'id', 'images', 'price', 'title']) assert.ok(k in p, `missing ${k}`); assert.ok(p.images.length <= 1); }
+    assert.ok(!JSON.stringify(products).match(/provenance|originalGst|csvRow|primarySource|weight/));
+  };
+  const keep = process.env.COMMERCE_PROVIDER; process.env.COMMERCE_PROVIDER = 'local'; await check();
+  process.env.COMMERCE_PROVIDER = 'shopify';
+  const node = { id: 'gid://shopify/Product/1', handle: 'scalloped-moon', title: 'Scalloped Moon', description: 'd', createdAt: 'x', availableForSale: true,
+    images: { nodes: [1, 2].map(i => ({ url: `https://cdn.shopify.com/${i}.jpg`, altText: null, width: 1, height: 1 })) }, priceRange: { minVariantPrice: money }, variants: { nodes: [], pageInfo: { hasNextPage: false } } };
+  shopify = () => ({ body: { data: { predictiveSearch: { products: [node] } } } }); await check();
+  process.env.COMMERCE_PROVIDER = keep;
+});
 test('account routes fail safe when customer accounts are not configured', async () => {
   const account = await import('../src/app/api/account/route'), login = await import('../src/app/api/account/login/route'),
     callback = await import('../src/app/api/account/callback/route'), logout = await import('../src/app/api/account/logout/route'), status = await import('../src/app/api/account/session/route');
