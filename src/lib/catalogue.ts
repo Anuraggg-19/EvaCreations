@@ -20,12 +20,18 @@ export const getCatalogue = cache(async ():Promise<Catalogue> => {
   const configured=local.categories.filter(c=>(mapping.collections as Record<string,string|null>)[c.slug]);
   if(!configured.length) throw new Error('Shopify collections have not been connected yet.');
   const products = new Map<string,Product>();
-  const categories = await Promise.all(configured.map(async c=>{
+  const results = await Promise.allSettled(configured.map(async c=>{
     const handle=(mapping.collections as Record<string,string|null>)[c.slug]!;
     const found=await collectionProducts(handle);
     for(const p of found){const old=products.get(p.id);products.set(p.id,{...p,categoryIds:[...new Set([...(old?.categoryIds||[]),c.id])]});}
     return {...c,image:found.find(p=>p.images.length)?.images[0]||c.image,productIds:found.map(p=>p.id),shopifyHandle:handle};
   }));
+  const categories = results.flatMap((result, index) => {
+    if (result.status === 'fulfilled') return [result.value];
+    console.error('[catalogue] collection unavailable', configured[index].slug);
+    return [];
+  });
+  if (!categories.length) throw new Error('Shopify collections are temporarily unavailable.');
   return presentation({categories,products:[...products.values()],mode:'shopify'});
 });
 export const getProduct=cache(async(handle:string)=>{
