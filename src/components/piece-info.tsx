@@ -36,12 +36,29 @@ export function PieceInfo({p}:{p:Product}){
   </>;
 }
 
-export function CompleteLook({p,qty,selected}:{p:Product;qty:number;selected:string}){
+// Some Shopify designs sell the two pieces as variants of the same product.
+// Never pair unrelated options such as ring sizes or finishes.
+function pairedVariants(p:Product,selected:string){
+  if(p.source!=='shopify'||p.matchingPiece||p.variants.length!==2)return;
+  const earrings=p.variants.find(v=>/^earrings$/i.test(v.title.trim()));
+  const pendant=p.variants.find(v=>/^pendant(?:\s*\+\s*chain)?$/i.test(v.title.trim()));
+  if(!earrings?.availableForSale||!pendant?.availableForSale||
+    ![earrings.id,pendant.id].includes(selected))return;
+  const piece=(v:typeof earrings):Product=>({
+    ...p,title:p.title+' '+v.title,variants:[v],price:v.price,
+    categoryIds:[v===earrings?'earrings':v.title.includes('+')?'pendant-necklaces':'pendants'],
+  });
+  return selected===earrings.id?[piece(earrings),piece(pendant)]:[piece(pendant),piece(earrings)];
+}
+
+export function CompleteLook({p:product,qty,selected,onView}:{p:Product;qty:number;selected:string;onView:()=>void}){
   const [paired,setPaired]=useState(false);
   const [chainId,setChainId]=useState('');
   const {busy,changeCart,setCartOpen}=useStore();
   const available=(item:Product)=>item.source==='local'?item.availabilityStatus!=='sold_out'&&item.price:item.variants.some(v=>v.availableForSale);
-  const other=p.matchingPiece;
+  const pair=pairedVariants(product,selected);
+  const p=pair?.[0]??product;
+  const other=pair?.[1]??p.matchingPiece;
   const match=other&&available(other)?other:null;
   const chains=(p.chains||[]).filter(available);
   const offerChain=p.categoryIds.includes('pendants')||(paired&&match?.categoryIds.includes('pendants'));
@@ -58,7 +75,9 @@ export function CompleteLook({p,qty,selected}:{p:Product;qty:number;selected:str
   return <section className="look"><h2>Complete the look</h2>
     <div><label><input type="checkbox" checked disabled/> {p.title}</label>{money(price(p))}</div>
     {match&&<div><label><input type="checkbox" checked={paired} onChange={e=>{setPaired(e.target.checked);setChainId('')}}/> {match.title}</label>
-      <Link href={'/products/'+match.handle}><PhotoImage photo={match.images[0]} sizes="38px"/>View</Link>{money(price(match))}</div>}
+      {pair?<button type="button" className="text-link" onClick={onView} aria-label="View set photos">View</button>:
+        <Link href={'/products/'+match.handle}><PhotoImage photo={match.images[0]} sizes="38px"/>View</Link>}{money(price(match))}</div>}
+    {pair&&chainNote(p)&&<p>{chainNote(p)}</p>}
     {offerChain&&chains.length>0&&<p>A chain is needed to wear this pendant. It is not included.</p>}
     {chain&&<Link href={'/products/'+chain.handle}><PhotoImage photo={chain.images[0]} sizes="38px"/>View chain</Link>}
     {offerChain&&chains.length>0&&<label>Add a chain<select value={chainId} onChange={e=>setChainId(e.target.value)}><option value="">No chain</option>{chains.map(c=><option key={c.id} value={c.id}>{c.title} · {money(price(c))}</option>)}</select></label>}
