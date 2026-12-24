@@ -1,5 +1,6 @@
 import 'server-only';
 import { cache } from 'react';
+import content from '@/data/product-content.json';
 import data from '@/data/catalogue.json';
 import mapping from '@/data/shopify-mapping.json';
 import merchandising from '@/data/merchandising.json';
@@ -15,7 +16,9 @@ function presentation(catalogue:Catalogue):Catalogue {
 }
 export const getCatalogue = cache(async ():Promise<Catalogue> => {
   const local = data as Catalogue;
-  if (!isShopify()) return presentation(local);
+  if (!isShopify()) return presentation({...local,products:local.products.map(p=>({...p,
+    description:content[p.id as keyof typeof content]?.description||p.description,
+    weight:(p as Product & {provenance?:{weight:string}}).provenance?.weight}))});
   if((mapping as {store?:string}).store!==process.env.SHOPIFY_STORE_DOMAIN?.trim().toLowerCase())throw new Error('Shopify mappings do not match the configured store.');
   const configured=local.categories.filter(c=>(mapping.collections as Record<string,string|null>)[c.slug]);
   if(!configured.length) throw new Error('Shopify collections have not been connected yet.');
@@ -36,6 +39,14 @@ export const getCatalogue = cache(async ():Promise<Catalogue> => {
 });
 export const getProduct=cache(async(handle:string)=>{
   const resolved=isShopify()?shopifyHandle(handle):((aliases.handles as Record<string,string>)[handle]||handle);
-  const local=(await getCatalogue()).products.find(p=>p.handle===resolved);
-  return local||(isShopify()?await productByHandle(resolved):null);
+  const {products}=await getCatalogue();
+  const previewId=Object.entries(mapping.products).find(([,p])=>p.handle===resolved)?.[0];
+  const item=isShopify()?await productByHandle(resolved):products.find(p=>p.handle===resolved||p.id===previewId);
+  if(!item)return null;
+  const find=(id?:string)=>products.find(p=>p.id===id);
+  const match=find(item.matchingProductId||item.matchingPiece?.id)||item.matchingPiece;
+  const pendant=match?.categoryIds.includes('pendants')?match:item;
+  const options=pendant.source==='shopify'&&pendant!==item?(await productByHandle(pendant.handle))?.chains:item.chains;
+  return {...item,categoryIds:find(item.id)?.categoryIds||item.categoryIds,matchingPiece:match,
+    chains:options||products.filter(p=>pendant.chainProductIds?.includes(p.id))};
 });
