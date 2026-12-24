@@ -96,7 +96,7 @@ export function Account({configured, status}: {configured: boolean; status?: str
         <div><a className="text-link" href={order.statusPageUrl}>{order.name} <ArrowRight size={13}/></a>
           <p>{new Date(order.processedAt).toLocaleDateString('en-IN')}</p>
           <p>{order.financialStatus.replaceAll('_', ' ')} · {order.fulfillmentStatus.replaceAll('_', ' ')}</p>
-        </div><span>{money(order.totalPrice)}</span>
+        </div><span className="line-price">{money(order.totalPrice)}</span>
       </article>) : <p>No orders yet. Your orders will appear here after you make a purchase.</p>}</div>
       {customer.orders.pageInfo.hasNextPage && <button disabled={loading || signingOut} className="button outline" onClick={() => void moreOrders()}>{loading ? 'Loading…' : 'More orders'}</button>}
     </section>
