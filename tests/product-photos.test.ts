@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import photos from '../src/data/product-photos.json';
 import data from '../src/data/catalogue.json';
 import mapping from '../src/data/shopify-mapping.json';
-import { getCatalogue, getProduct } from '../src/lib/catalogue';
+import { getCatalogue, getProduct, withPhotos } from '../src/lib/catalogue';
 
 const entries = Object.entries(photos as Record<string, { url: string }[]>);
 
@@ -17,7 +17,7 @@ test('extra photographs belong to real products and their files exist', () => {
   }
 });
 
-test('extra photographs follow the main Shopify photograph in listings and on the product page', async () => {
+test('extra photographs follow the main Shopify photograph, or lead when marked main', async () => {
   const [localId, extra] = entries[0];
   const mapped = (mapping.products as Record<string, { id: string; handle: string }>)[localId];
   const cdn = (n: number) => `https://cdn.shopify.com/${n}.webp`;
@@ -39,6 +39,10 @@ test('extra photographs follow the main Shopify photograph in listings and on th
     const { products } = await getCatalogue();
     assert.deepEqual(products.find(p => p.id === mapped.id)!.images.map(i => i.url), expected);
     assert.deepEqual(products.find(p => p.handle === 'other')!.images.map(i => i.url), [cdn(1), cdn(2)]);
+    const [leadId, lead] = entries.find(([, list]) => (list[0] as { main?: boolean }).main)!;
+    const leadMapped = (mapping.products as Record<string, { id: string }>)[leadId];
+    const base = products.find(p => p.handle === 'other')!;
+    assert.deepEqual(withPhotos({ ...base, id: leadMapped.id }).images.map(i => i.url), [...lead.map(p => p.url), cdn(1), cdn(2)]);
     assert.deepEqual((await getProduct(mapped.handle))!.images.map(i => i.url), expected);
   } finally {
     globalThis.fetch = realFetch;

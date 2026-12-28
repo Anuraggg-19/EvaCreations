@@ -9,12 +9,14 @@ import aliases from '@/data/catalogue-aliases.json';
 import type { Catalogue, Product } from './types';
 import { isShopify, collectionProducts, productByHandle } from './shopify';
 import { shopifyHandle, verifiedProductMappings } from './shopify-identity';
-// Extra photographs kept in the repo, shown straight after the main photograph.
-function withPhotos(product:Product):Product {
+// Extra photographs kept in the repo. They follow the main photograph, or lead when the first is marked `main`.
+export function withPhotos(product:Product):Product {
   const localId=product.source==='shopify'
     ?Object.entries(mapping.products).find(([,p])=>p.id===product.id)?.[0]:product.id;
-  const extra=(extraPhotos as Record<string,Product['images']>)[localId||''];
-  return extra?{...product,images:[...product.images.slice(0,1),...extra,...product.images.slice(1)]}:product;
+  const extra=(extraPhotos as Record<string,(Product['images'][number]&{main?:boolean})[]>)[localId||''];
+  if(!extra)return product;
+  const lead=extra[0].main?0:1;
+  return {...product,images:[...product.images.slice(0,lead),...extra.map(({url,alt,width,height})=>({url,alt,width,height})),...product.images.slice(lead)]};
 }
 function presentation(catalogue:Catalogue):Catalogue {
   const localCovers=merchandising.categoryCovers as Record<string,string>;
