@@ -1,34 +1,50 @@
 {
   "slides": [
     {
-      "id": "everyday",
+      "id": "ribbon-knot",
       "category": "earrings",
-      "eyebrow": "THE EVA COLLECTION",
-      "heading": "A little detail.\nA lasting impression.",
-      "description": "Find the pieces that feel a little more like you.",
-      "cta": "Explore the collection",
-      "focalPoint": "center"
+      "eyebrow": "Ribbon Knot",
+      "heading": "A little twist.\nA lot of charm.",
+      "cta": "Shop earrings",
+      "alt": "A rose-toned Ribbon Knot stud worn against swept-back hair",
+      "focalPoint": "53% 60%",
+      "image": "/banners/ribbon-knot.webp"
     },
     {
-      "id": "necklines",
+      "id": "marigold-heirloom",
       "category": "mangalsutra",
-      "eyebrow": "CLOSE TO YOUR HEART",
-      "heading": "Make the everyday\nfeel extraordinary.",
-      "description": "Discover the details of our mangalsutra collection.",
-      "cta": "Discover mangalsutra",
-      "focalPoint": "center"
+      "eyebrow": "Marigold Heirloom",
+      "heading": "Tradition,\nreimagined.",
+      "cta": "Shop mangalsutras",
+      "alt": "A hand holding the black-beaded Marigold Heirloom mangalsutra",
+      "focalPoint": "50% 82%",
+      "image": "/banners/marigold-heirloom.webp"
     },
     {
-      "id": "together",
+      "id": "paisley-spindle",
       "category": "pendant-necklaces",
-      "eyebrow": "BEAUTIFULLY TOGETHER",
-      "heading": "Some things just\nbelong together.",
-      "description": "Explore our pendants with matching chains.",
-      "cta": "Explore pendant necklaces",
-      "focalPoint": "center"
+      "eyebrow": "Paisley Spindle",
+      "heading": "Silver against\nsoft linen.",
+      "cta": "Shop pendant necklaces",
+      "alt": "Paisley Spindle pendant on a fine chain framed by sage linen",
+      "focalPoint": "48% 70%",
+      "image": "/banners/paisley-spindle.webp"
     }
   ],
   "categoryCovers": {},
   "featuredProductIds": [],
-  "note": "Editorial copy is provisional for merchant approval. Set categoryCovers to local product IDs and featuredProductIds to explicit IDs. All photographs come from the actual catalogue."
+  "spotlights": [
+    {
+      "handle": "scalloped-moon",
+      "label": "Pendant & earrings",
+      "image": "/catalogue/55a8d41f911f4d8ab909e2aa75c42fb9cd782d3e7fa4abb8a4bbe5774dac6d68.webp",
+      "alt": "Scalloped Moon pendant and matching studs on teal velvet"
+    },
+    {
+      "handle": "mint-kites",
+      "label": "Ring",
+      "image": "/banners/mint-kites.webp",
+      "alt": "Mint Kites open ring with two green stones on a sunlit hand"
+    }
+  ]
 }

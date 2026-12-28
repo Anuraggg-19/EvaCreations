@@ -64,8 +64,25 @@ export async function predictiveSearch(query:string):Promise<Product[]> {
   return data.predictiveSearch.products.map(p=>normaliseProduct(p));
 }
 export async function productByHandle(handle:string):Promise<Product|null> {
-  const data=await graphql<{product:ShopifyProduct|null}>(`query Product($handle:String!){product(handle:$handle){${productFields}}}`,{handle});
-  return data.product?normaliseProduct(data.product):null;
+  type Details = ShopifyProduct & {
+    productType:string;
+    specs:({key:string;value:string}|null)[];
+    matching:{reference:ShopifyProduct|null}|null;
+    chains:{references:{nodes:ShopifyProduct[]}|null}|null;
+  };
+  const {product:p}=await graphql<{product:Details|null}>(`query Product($handle:String!){product(handle:$handle){
+    ${productFields} productType
+    specs:metafields(identifiers:[{namespace:"custom",key:"metal"},{namespace:"custom",key:"weight_g"},{namespace:"custom",key:"dimensions"},{namespace:"custom",key:"chain_length"},{namespace:"custom",key:"fit"}]){key value}
+    matching:metafield(namespace:"custom",key:"matching_piece"){reference{... on Product{${productFields}}}}
+    chains:metafield(namespace:"custom",key:"chain_options"){references(first:10){nodes{... on Product{${productFields}}}}}
+  }}`,{handle});
+  if(!p)return null;
+  const fields=Object.fromEntries(p.specs.flatMap(f=>f?[[f.key,f.value]]:[]));
+  const description=p.description.replace(/(\S)(?=Dimensions:|Pendant:|Earrings:|Pendant \+ chain:)/g,'$1\n');
+  return {...normaliseProduct(p),description,productType:p.productType,material:fields.metal,weight:fields.weight_g,
+    dimensions:fields.dimensions,chainLength:fields.chain_length,fit:fields.fit,
+    matchingPiece:p.matching?.reference?normaliseProduct(p.matching.reference):undefined,
+    chains:p.chains?.references?.nodes.map(c=>normaliseProduct(c))};
 }
 export async function searchProducts(query:string):Promise<Product[]> {
   const products:Product[]=[];let cursor:string|null=null;
@@ -102,13 +119,13 @@ export async function identifyCart(id: string, accessToken: string | null, buyer
   if (data.cartBuyerIdentityUpdate.userErrors.length || !data.cartBuyerIdentityUpdate.cart) throw new Error('Your checkout identity could not be updated.');
   return (await completeCart(data.cartBuyerIdentityUpdate.cart,buyerIp))!;
 }
-export async function mutateCart(action:string,id:string|null,merchandiseId:string|undefined,lineId:string|undefined,quantity:number,buyerIp?:string,customerAccessToken?:string|null) {
+export async function mutateCart(action:string,id:string|null,merchandiseId:string|undefined,lineId:string|undefined,quantity:number,buyerIp?:string,customerAccessToken?:string|null,lines?:{merchandiseId:string;quantity:number}[]) {
   let operation:string,query:string,variables:Record<string,unknown>;
   if (action==='add'&&!id) {
     operation='cartCreate'; query=`mutation Create($input:CartInput!){cartCreate(input:$input){cart{${cartFields}}userErrors{message}}}`;
-    variables={input:{lines:[{merchandiseId,quantity}],...(customerAccessToken?{buyerIdentity:{customerAccessToken}}:{})}};
+    variables={input:{lines:lines??[{merchandiseId,quantity}],...(customerAccessToken?{buyerIdentity:{customerAccessToken}}:{})}};
   } else if (action==='add') {
-    operation='cartLinesAdd';query=`mutation Add($id:ID!,$lines:[CartLineInput!]!){cartLinesAdd(cartId:$id,lines:$lines){cart{${cartFields}}userErrors{message}}}`;variables={id,lines:[{merchandiseId,quantity}]};
+    operation='cartLinesAdd';query=`mutation Add($id:ID!,$lines:[CartLineInput!]!){cartLinesAdd(cartId:$id,lines:$lines){cart{${cartFields}}userErrors{message}}}`;variables={id,lines:lines??[{merchandiseId,quantity}]};
   } else if (action==='update') {
     operation='cartLinesUpdate';query=`mutation Update($id:ID!,$lines:[CartLineUpdateInput!]!){cartLinesUpdate(cartId:$id,lines:$lines){cart{${cartFields}}userErrors{message}}}`;variables={id,lines:[{id:lineId,quantity}]};
   } else {
