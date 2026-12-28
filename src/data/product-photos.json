@@ -96,5 +96,131 @@
       "width": 1254,
       "height": 1254
     }
+  ],
+  "353946ec-b86d-452d-b28d-c139b946c842": [
+    {
+      "url": "/catalogue/evening-kite-styled.webp",
+      "alt": "Evening Kite necklace on a styled background",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/evening-kite-worn.webp",
+      "alt": "Evening Kite necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/evening-kite-plain.webp",
+      "alt": "Evening Kite necklace on a plain light background",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "d21d3c7e-9b3c-4994-b8fe-6123447869d0": [
+    {
+      "url": "/catalogue/tasselled-tile-worn.webp",
+      "alt": "Tasselled Tile necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/tasselled-tile-plain.webp",
+      "alt": "Tasselled Tile necklace on a plain light background",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/tasselled-tile-styled.webp",
+      "alt": "Tasselled Tile necklace on a styled background",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "046246df-d334-4028-82c6-86e6e93a4339": [
+    {
+      "url": "/catalogue/three-little-shells-plain.webp",
+      "alt": "Three Little Shells necklace on a plain light background",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/three-little-shells-worn.webp",
+      "alt": "Three Little Shells necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/three-little-shells-styled.webp",
+      "alt": "Three Little Shells necklace on a styled background",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "d8fd2fca-429f-4103-bab2-be61f37376f9": [
+    {
+      "url": "/catalogue/twin-tides-styled.webp",
+      "alt": "Twin Tides necklace on a styled background",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/twin-tides-worn.webp",
+      "alt": "Twin Tides necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/twin-tides-plain.webp",
+      "alt": "Twin Tides necklace on a plain light background",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "d34e6c95-cedc-4393-9d7c-a87218182ef4": [
+    {
+      "url": "/catalogue/willow-and-shell-styled.webp",
+      "alt": "Willow & Shell necklace on a styled background",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/willow-and-shell-plain.webp",
+      "alt": "Willow & Shell necklace on a plain light background",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/willow-and-shell-worn.webp",
+      "alt": "Willow & Shell necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "307ebe87-7254-4b3c-a0a6-bb43543d0f45": [
+    {
+      "url": "/catalogue/woven-square-worn.webp",
+      "alt": "Woven Square necklace worn at the neckline",
+      "width": 1254,
+      "height": 1254,
+      "main": true
+    },
+    {
+      "url": "/catalogue/woven-square-styled.webp",
+      "alt": "Woven Square necklace on a styled background",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "url": "/catalogue/woven-square-plain.webp",
+      "alt": "Woven Square necklace on a plain light background",
+      "width": 1254,
+      "height": 1254
+    }
   ]
 }
