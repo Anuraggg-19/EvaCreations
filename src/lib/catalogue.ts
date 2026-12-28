@@ -3,11 +3,19 @@ import { cache } from 'react';
 import content from '@/data/product-content.json';
 import data from '@/data/catalogue.json';
 import mapping from '@/data/shopify-mapping.json';
+import extraPhotos from '@/data/product-photos.json';
 import merchandising from '@/data/merchandising.json';
 import aliases from '@/data/catalogue-aliases.json';
 import type { Catalogue, Product } from './types';
 import { isShopify, collectionProducts, productByHandle } from './shopify';
 import { shopifyHandle, verifiedProductMappings } from './shopify-identity';
+// Extra photographs kept in the repo, shown straight after the main photograph.
+function withPhotos(product:Product):Product {
+  const localId=product.source==='shopify'
+    ?Object.entries(mapping.products).find(([,p])=>p.id===product.id)?.[0]:product.id;
+  const extra=(extraPhotos as Record<string,Product['images']>)[localId||''];
+  return extra?{...product,images:[...product.images.slice(0,1),...extra,...product.images.slice(1)]}:product;
+}
 function presentation(catalogue:Catalogue):Catalogue {
   const localCovers=merchandising.categoryCovers as Record<string,string>;
   const productMappings=verifiedProductMappings();
@@ -16,7 +24,7 @@ function presentation(catalogue:Catalogue):Catalogue {
 }
 export const getCatalogue = cache(async ():Promise<Catalogue> => {
   const local = data as Catalogue;
-  if (!isShopify()) return presentation({...local,products:local.products.map(p=>({...p,
+  if (!isShopify()) return presentation({...local,products:local.products.map(p=>withPhotos({...p,
     description:content[p.id as keyof typeof content]?.description||p.description,
     weight:(p as Product & {provenance?:{weight:string}}).provenance?.weight}))});
   if((mapping as {store?:string}).store!==process.env.SHOPIFY_STORE_DOMAIN?.trim().toLowerCase())throw new Error('Shopify mappings do not match the configured store.');
@@ -35,13 +43,14 @@ export const getCatalogue = cache(async ():Promise<Catalogue> => {
     return [];
   });
   if (!categories.length) throw new Error('Shopify collections are temporarily unavailable.');
-  return presentation({categories,products:[...products.values()],mode:'shopify'});
+  return presentation({categories,products:[...products.values()].map(withPhotos),mode:'shopify'});
 });
 export const getProduct=cache(async(handle:string)=>{
   const resolved=isShopify()?shopifyHandle(handle):((aliases.handles as Record<string,string>)[handle]||handle);
   const {products}=await getCatalogue();
   const previewId=Object.entries(mapping.products).find(([,p])=>p.handle===resolved)?.[0];
-  const item=isShopify()?await productByHandle(resolved):products.find(p=>p.handle===resolved||p.id===previewId);
+  const fetched=isShopify()?await productByHandle(resolved):null;
+  const item=isShopify()?fetched&&withPhotos(fetched):products.find(p=>p.handle===resolved||p.id===previewId);
   if(!item)return null;
   const find=(id?:string)=>products.find(p=>p.id===id);
   const match=find(item.matchingProductId||item.matchingPiece?.id)||item.matchingPiece;
