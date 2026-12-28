@@ -17,7 +17,7 @@ export default async function Home(){
   const curated=merchandising.featuredProductIds as string[];
   const spotlights=merchandising.spotlights.flatMap(tile=>{
     const localId=Object.entries(mapping.products).find(([,entry])=>entry.handle===tile.handle)?.[0];
-    const product=products.find(p=>mode==='local'?p.id===localId:p.handle===tile.handle);
+    const product=products.find(p=>mode==='local'?(p.design?.id||p.id)===localId:(p.design?.handle||p.handle)===tile.handle);
     return product?[{...tile,product}]:[];
   });
   const detail=products.filter(p=>p.categoryIds.includes(cats.find(c=>c.slug==='earrings')?.id||'')).slice(1,5);
@@ -45,7 +45,7 @@ export default async function Home(){
             <Image src={image} alt={alt} fill sizes="(max-width:640px) 100vw, (max-width:1440px) 45vw, 640px"/>
           </div>
           <div className="spotlight-caption">
-            <div><span className="eyebrow">{label}</span><h2>{product.title}</h2></div>
+            <div><span className="eyebrow">{label}</span><h2>{product.design?.title||product.title}</h2></div>
             <ArrowUpRight size={24} strokeWidth={1.3} aria-hidden/>
           </div>
         </Link>

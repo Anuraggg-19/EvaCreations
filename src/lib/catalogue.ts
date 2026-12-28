@@ -8,6 +8,7 @@ import merchandising from '@/data/merchandising.json';
 import aliases from '@/data/catalogue-aliases.json';
 import type { Catalogue, Product } from './types';
 import { isShopify, collectionProducts, productByHandle } from './shopify';
+import { pieceHandle, splitPieces } from './pieces';
 import { shopifyHandle, verifiedProductMappings } from './shopify-identity';
 // Extra photographs kept in the repo. They follow the main photograph, or lead when the first is marked `main`.
 export function withPhotos(product:Product):Product {
@@ -26,9 +27,9 @@ function presentation(catalogue:Catalogue):Catalogue {
 }
 export const getCatalogue = cache(async ():Promise<Catalogue> => {
   const local = data as Catalogue;
-  if (!isShopify()) return presentation({...local,products:local.products.map(p=>withPhotos({...p,
+  if (!isShopify()) return presentation({...local,products:local.products.flatMap(p=>splitPieces(withPhotos({...p,
     description:content[p.id as keyof typeof content]?.description||p.description,
-    weight:(p as Product & {provenance?:{weight:string}}).provenance?.weight}))});
+    weight:(p as Product & {provenance?:{weight:string}}).provenance?.weight})))});
   if((mapping as {store?:string}).store!==process.env.SHOPIFY_STORE_DOMAIN?.trim().toLowerCase())throw new Error('Shopify mappings do not match the configured store.');
   const configured=local.categories.filter(c=>(mapping.collections as Record<string,string|null>)[c.slug]);
   if(!configured.length) throw new Error('Shopify collections have not been connected yet.');
@@ -37,7 +38,7 @@ export const getCatalogue = cache(async ():Promise<Catalogue> => {
     const handle=(mapping.collections as Record<string,string|null>)[c.slug]!;
     const found=await collectionProducts(handle);
     for(const p of found){const old=products.get(p.id);products.set(p.id,{...p,categoryIds:[...new Set([...(old?.categoryIds||[]),c.id])]});}
-    return {...c,image:found.find(p=>p.images.length)?.images[0]||c.image,productIds:found.map(p=>p.id),shopifyHandle:handle};
+    return {...c,image:found.flatMap(p=>splitPieces({...p,categoryIds:[c.id]})).find(p=>p.categoryIds.includes(c.id)&&p.images.length)?.images[0]||c.image,productIds:found.map(p=>p.id),shopifyHandle:handle};
   }));
   const categories = results.flatMap((result, index) => {
     if (result.status === 'fulfilled') return [result.value];
@@ -45,19 +46,26 @@ export const getCatalogue = cache(async ():Promise<Catalogue> => {
     return [];
   });
   if (!categories.length) throw new Error('Shopify collections are temporarily unavailable.');
-  return presentation({categories,products:[...products.values()].map(withPhotos),mode:'shopify'});
+  return presentation({categories,products:[...products.values()].map(withPhotos).flatMap(splitPieces),mode:'shopify'});
 });
 export const getProduct=cache(async(handle:string)=>{
-  const resolved=isShopify()?shopifyHandle(handle):((aliases.handles as Record<string,string>)[handle]||handle);
   const {products}=await getCatalogue();
-  const previewId=Object.entries(mapping.products).find(([,p])=>p.handle===resolved)?.[0];
-  const fetched=isShopify()?await productByHandle(resolved):null;
-  const item=isShopify()?fetched&&withPhotos(fetched):products.find(p=>p.handle===resolved||p.id===previewId);
+  const lookup=async(name:string):Promise<Product[]>=>{
+    const resolved=isShopify()?shopifyHandle(name):((aliases.handles as Record<string,string>)[name]||name);
+    if(isShopify()){const fetched=await productByHandle(resolved);return fetched?splitPieces(withPhotos(fetched)):[];}
+    const previewId=Object.entries(mapping.products).find(([,p])=>p.handle===resolved)?.[0];
+    return products.filter(p=>[p.handle,p.design?.handle].includes(resolved)||(previewId&&[p.id,p.design?.id].includes(previewId)));
+  };
+  // A design's own handle leads to its first piece. A piece handle leads to that piece.
+  const piece=pieceHandle(handle);
+  const pieces=piece?await lookup(piece.base):[];
+  const found=pieces.length>1?pieces:await lookup(handle);
+  const item=(found.length>1&&found.find(p=>p.design?.kind===piece?.kind))||found[0];
   if(!item)return null;
   const find=(id?:string)=>products.find(p=>p.id===id);
-  const match=find(item.matchingProductId||item.matchingPiece?.id)||item.matchingPiece;
+  const match=found.find(p=>p!==item)||find(item.matchingProductId||item.matchingPiece?.id)||item.matchingPiece;
   const pendant=match?.categoryIds.includes('pendants')?match:item;
-  const options=pendant.source==='shopify'&&pendant!==item?(await productByHandle(pendant.handle))?.chains:item.chains;
+  const options=pendant.source==='shopify'&&pendant!==item&&!item.design?(await productByHandle(pendant.handle))?.chains:item.chains;
   return {...item,categoryIds:find(item.id)?.categoryIds||item.categoryIds,matchingPiece:match,
     chains:options||products.filter(p=>pendant.chainProductIds?.includes(p.id))};
 });

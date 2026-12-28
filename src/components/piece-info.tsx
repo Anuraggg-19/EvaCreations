@@ -36,32 +36,12 @@ export function PieceInfo({p}:{p:Product}){
   </>;
 }
 
-// Local option IDs are for preview only. Only Shopify variants can enter a bag.
-function pairedPieces(p:Product,selected:string){
-  if(p.matchingPiece)return;
-  const options=p.source==='local'
-    ? (p.catalogueOptions??[]).map(o=>({id:o.id,title:o.label,price:o.price}))
-    : p.variants;
-  if(options.length!==2)return;
-  const earrings=options.find(o=>/^earrings$/i.test(o.title.trim()));
-  const pendant=options.find(o=>/^pendant(?:\s*\+\s*chain)?$/i.test(o.title.trim()));
-  if(!earrings?.price||!pendant?.price||![earrings.id,pendant.id].includes(selected))return;
-  const piece=(o:typeof earrings):Product=>({
-    ...p,title:p.title+' '+o.title,price:o.price,
-    variants:p.source==='shopify'?p.variants.filter(v=>v.id===o.id):[],
-    categoryIds:[o===earrings?'earrings':o.title.includes('+')?'pendant-necklaces':'pendants'],
-  });
-  return selected===earrings.id?[piece(earrings),piece(pendant)]:[piece(pendant),piece(earrings)];
-}
-
-export function CompleteLook({p:product,qty,selected,onView}:{p:Product;qty:number;selected:string;onView:()=>void}){
+export function CompleteLook({p,qty,selected}:{p:Product;qty:number;selected:string}){
   const [paired,setPaired]=useState(false);
   const [chainId,setChainId]=useState('');
   const {busy,changeCart,setCartOpen}=useStore();
   const available=(item:Product)=>item.source==='local'?item.availabilityStatus!=='sold_out'&&item.price:item.variants.some(v=>v.availableForSale);
-  const pair=pairedPieces(product,selected);
-  const p=pair?.[0]??product;
-  const other=pair?.[1]??p.matchingPiece;
+  const other=p.matchingPiece;
   const match=other&&available(other)?other:null;
   const chains=(p.chains||[]).filter(available);
   const offerChain=p.categoryIds.includes('pendants')||(paired&&match?.categoryIds.includes('pendants'));
@@ -78,9 +58,7 @@ export function CompleteLook({p:product,qty,selected,onView}:{p:Product;qty:numb
   return <section className="look"><h2>Complete the look</h2>
     <div><label><input type="checkbox" checked disabled/> {p.title}</label>{money(price(p))}</div>
     {match&&<div><label><input type="checkbox" checked={paired} onChange={e=>{setPaired(e.target.checked);setChainId('')}}/> {match.title}</label>
-      {pair?<button type="button" className="look-preview" onClick={onView} aria-label="View set photos"><PhotoImage photo={match.images[0]} sizes="38px"/>View</button>:
-        <Link href={'/products/'+match.handle}><PhotoImage photo={match.images[0]} sizes="38px"/>View</Link>}{money(price(match))}</div>}
-    {pair&&chainNote(p)&&<p>{chainNote(p)}</p>}
+      <Link href={'/products/'+match.handle}><PhotoImage photo={match.images[0]} sizes="38px"/>View</Link>{money(price(match))}</div>}
     {offerChain&&chains.length>0&&<p>A chain is needed to wear this pendant. It is not included.</p>}
     {chain&&<Link href={'/products/'+chain.handle}><PhotoImage photo={chain.images[0]} sizes="38px"/>View chain</Link>}
     {offerChain&&chains.length>0&&<label>Add a chain<select value={chainId} onChange={e=>setChainId(e.target.value)}><option value="">No chain</option>{chains.map(c=><option key={c.id} value={c.id}>{c.title} · {money(price(c))}</option>)}</select></label>}
