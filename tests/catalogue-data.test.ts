@@ -1,3 +1,4 @@
+import photos from '../src/data/product-photos.json';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
@@ -17,7 +18,7 @@ test('catalogue has 121 products with unique ids, handles and titles', () => {
 });
 test('every product has at least one image and every image file exists', () => {
   for (const p of products) {
-    assert.ok(p.images.length > 0, `${p.title} has no image`);
+    assert.ok(p.images.length + ((photos as Record<string, unknown[]>)[p.id]?.length || 0) > 0, `${p.title} has no image`);
     for (const i of p.images) assert.ok(existsSync(join(root, 'public', i.url)), `missing ${i.url}`);
   }
 });

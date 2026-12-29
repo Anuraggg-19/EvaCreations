@@ -17,21 +17,25 @@ export function chainNote(p:Product){
 export function PieceInfo({p}:{p:Product}){
   const cat=p.categoryIds[0];
   const size=p.dimensions?.replace(/^pendant\s*=?/i,'').split(/chain length/i);
-  const dimensions=size?.[0].match(/×\s*[\d.]+$/)?undefined:size?.[0].trim().replace(/\s*mm$/i,' mm').replace(/ INCHES LENGTH/i,' in');
+  // The client's sheet gives every size in millimetres but leaves the unit off some rows.
+  const dimensions=size?.[0].trim().replace(/(×\s*[\d.]+)$/,'$1 mm').replace(/\s*mm$/i,' mm').replace(/ INCHES LENGTH/i,' in length');
   const length=p.chainLength||size?.[1]?.trim().replace(/\s*TO\s*/i,'–').replace(/\s*INCHES/i,' in');
-  const fit=p.fit||(dimensions==='ADJUSTABLE'?'Adjustable':null);
+  const adjustable=/^adjustable$/i.test(dimensions||'');
+  const fit=p.fit||(adjustable?'Adjustable':null);
+  const category=cat?.replaceAll('-',' ').replace(/^./,c=>c.toUpperCase());
+  // Every page has the same sections. A dash marks a detail the client has not supplied yet.
   return <>
-    {p.description&&<details className="product-info" open><summary>Description</summary><p style={{whiteSpace:'pre-line'}}>{p.description}</p></details>}
+    <details className="product-info" open><summary>Description</summary><p style={{whiteSpace:'pre-line'}}>{p.description||'—'}</p></details>
     <details className="product-info"><summary>Specifications</summary>
-      {p.productType&&<p>Type: {p.productType}</p>}
-      {cat&&<p>Category: {cat.replaceAll('-',' ')}</p>}
+      <p>Type: {p.productType||category||'—'}</p>
+      <p>Category: {category||'—'}</p>
       <p>Metal: {p.material||'Silver'}</p>
-      {p.weight&&<p>Approximate weight: {p.weight} g</p>}
+      <p>Approximate weight: {p.weight?`${p.weight} g`:'—'}</p>
       {chainNote(p)&&<p>{chainNote(p)}</p>}{fit&&<p>Fit: {fit}</p>}
     </details>
-    {((dimensions&&dimensions!=='ADJUSTABLE')||length)&&<details className="product-info"><summary>Dimensions</summary>
-      {dimensions&&dimensions!=='ADJUSTABLE'&&<p>{dimensions}</p>}{length&&<p>Chain: {length}</p>}
-    </details>}
+    <details className="product-info"><summary>Dimensions</summary>
+      <p>{adjustable?'Adjustable':dimensions||'—'}</p>{length&&<p>Chain: {length}</p>}
+    </details>
     <details className="product-info"><summary>Product care</summary><p>{care.all}</p><p>{care[cat as keyof typeof care]}</p></details>
   </>;
 }

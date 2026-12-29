@@ -32,8 +32,7 @@
         "86eb11a2-8a9f-41f8-a464-6c7466796bd1",
         "fc2ebbdc-4aea-452e-acad-e64e129f0459",
         "48e62acc-e95b-45b4-b30a-9cd3b54a2f07",
-        "ff8741ef-18b1-4763-8b1e-e99170c6c18a",
-        "82e1d204-48b5-414c-bfb6-b0e4bc0563ac"
+        "ff8741ef-18b1-4763-8b1e-e99170c6c18a"
       ],
       "shopifyHandle": null
     },
@@ -95,10 +94,10 @@
       "slug": "rings",
       "name": "Rings",
       "image": {
-        "url": "/catalogue/4b18ca2a2acf6af8c29912bb1100148a7fba9e2b4009c3151b8ee130e86dc2bb.webp",
-        "alt": "Daisy Crown — client catalogue photograph",
-        "width": 900,
-        "height": 1200
+        "url": "/catalogue/daisy-crown.webp",
+        "alt": "Daisy Crown",
+        "width": 1254,
+        "height": 1254
       },
       "productIds": [
         "00aa02ee-7b94-40d7-80e0-5808108f485e",
@@ -132,10 +131,10 @@
       "slug": "toe-rings",
       "name": "Toe Rings",
       "image": {
-        "url": "/catalogue/2fae1912cdeadf0463637e3eb7125383664b68d06b41f423c3a93a313d3b5d41.webp",
-        "alt": "Ripple Hoops — client catalogue photograph",
-        "width": 900,
-        "height": 1200
+        "url": "/catalogue/ripple-hoops.webp",
+        "alt": "Ripple Hoops",
+        "width": 1254,
+        "height": 1254
       },
       "productIds": [
         "21b13e52-ba42-4796-b64e-13ba3c065a79",
@@ -176,7 +175,8 @@
         "3af65106-931c-4cbb-bf51-e5c0ce944522",
         "6daf5655-72ba-42f2-bb56-686ba969d081",
         "99f8fd14-02ae-46c5-b3da-03f6fc699b08",
-        "115ba58a-aa8d-4926-964c-47899da8f32f"
+        "115ba58a-aa8d-4926-964c-47899da8f32f",
+        "82e1d204-48b5-414c-bfb6-b0e4bc0563ac"
       ],
       "shopifyHandle": null
     },
@@ -206,10 +206,10 @@
       "slug": "mangalsutra",
       "name": "Mangalsutra",
       "image": {
-        "url": "/catalogue/5ee7537f46fc76a017115973e1b79ef23eeef0ecad29eb33de5b6466b770019c.webp",
-        "alt": "Twin Tides — client catalogue photograph",
-        "width": 900,
-        "height": 1200
+        "url": "/catalogue/twin-tides-styled.webp",
+        "alt": "Twin Tides necklace on a styled background",
+        "width": 1254,
+        "height": 1254
       },
       "productIds": [
         "d8fd2fca-429f-4103-bab2-be61f37376f9",
@@ -266,24 +266,6 @@
           "alt": "Petal & Heart — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/6fd057c8b702688e2157e204c2783f3875d3c5f0ddd8b02820ec48ac11b4e35b.webp",
-          "alt": "Petal & Heart — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7288bf5525ef66d5093af2b431ccd83c169530a881ad4b0b847d2ed39bf3f926.webp",
-          "alt": "Petal & Heart — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/bf3079fd5d0580c9a934cfaa294faa9fedad2eb4160cc8a75524b95a40d1b3d3.webp",
-          "alt": "Petal & Heart — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -342,24 +324,6 @@
           "alt": "Golden Scroll — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/e6ab19cc601c84243a526fa94370c92de2e7fb029dce6858d51409598292fe37.webp",
-          "alt": "Golden Scroll — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/afd28950b3744f9ea1ffa97ea587274e4b9100da5df2b09c0a89b8ea47a6d68d.webp",
-          "alt": "Golden Scroll — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/aed14dac8a9a36851ef145c3bd73a3974e20f430b4b5db4939ced48001dd4b2e.webp",
-          "alt": "Golden Scroll — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -421,12 +385,6 @@
           "alt": "Lunar Twist — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/1044e346baeda16406f2391c8d8bf9021c02858b07ac78cc507aecfda54fd283.webp",
-          "alt": "Lunar Twist — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -483,18 +441,6 @@
           "alt": "Midnight Constellation — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/3a8a93d69dd5afb5d2c8fbc2e0b91911794dcbf9ef86ea6512277e0454198684.webp",
-          "alt": "Midnight Constellation — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d0c25d0e64594820b34aaf0bd1a8d35d087eea4bdb4d88b8356b9f3f93cfb0a7.webp",
-          "alt": "Midnight Constellation — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -555,30 +501,6 @@
           "alt": "River Pebbles — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/78292163d161b8646db56b42fd3e304ce781898396ccd61818de4c219d4168fd.webp",
-          "alt": "River Pebbles — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f936ba6347d6fe4f2fa8e58e9d8599c699640ef3b3b75595ee4f97f7030f1913.webp",
-          "alt": "River Pebbles — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4b8f2150e3472383e46e96699c8e3d7c9a70dc210aac76ea1b0abc4d8a5a3933.webp",
-          "alt": "River Pebbles — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3336267cd96fad3f0f5d4433b2481ec72583755d3e9dc92b272163aa367ddfeb.webp",
-          "alt": "River Pebbles — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -641,24 +563,6 @@
           "alt": "Dewdrop Crescent — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/103ae6264c1f23ceed593f7211895fea162110b5c528bd282ce2a1c76c5c8f6f.webp",
-          "alt": "Dewdrop Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a971a08c84ee8cad0ebca3ee037c4e30552caa48623088f0905163f8ad9409f5.webp",
-          "alt": "Dewdrop Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/52b3cfbdeaf430bc0b869f7a9cd603e8aa8976d7860a0cbaf9974016fd0eb91c.webp",
-          "alt": "Dewdrop Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -720,18 +624,6 @@
           "alt": "Parallel Lines — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/06430d056fc3ef4569af84cc5df21e8ebc7daccaa2f625c8fb01b8cab280815b.webp",
-          "alt": "Parallel Lines — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/222eb784249301cc6dea60813000a27c52fd57b0cc1dfcf4ea6482abc4928c5c.webp",
-          "alt": "Parallel Lines — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -789,18 +681,6 @@
           "alt": "Ivory Comet — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/dc101fa4de1801f040e23bb7d0b3eaa3d05cfded73bee9fb3c19b40deb1de88d.webp",
-          "alt": "Ivory Comet — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5a4ae50f13384e47e9e138015a0e1c03b78193055de0e5e185296857f07bb234.webp",
-          "alt": "Ivory Comet — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -862,36 +742,6 @@
           "alt": "Ribbon Knot — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/1ed38b44ed11edd56b48266a3bbc2f3bcf53ba067500382ed0087a47f23211cd.webp",
-          "alt": "Ribbon Knot — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/94ecb2c5d9561168013d145673278ab82e14eeb04e04513108f67f1a20364046.webp",
-          "alt": "Ribbon Knot — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7990561817569896e4646c1edf4b0986b28ed99e289d01f85b79fcfde53fd37c.webp",
-          "alt": "Ribbon Knot — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c900fe2cc1b9e8c8ca45d7b6403cb994b68dd3056db92cea55749a64e09c1880.webp",
-          "alt": "Ribbon Knot — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b1a853cff77f30838b68196536c5913731b0a15c74141281b740b5d80a5df43b.webp",
-          "alt": "Ribbon Knot — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -956,18 +806,6 @@
           "alt": "Scarlet & Sage — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/4be85d41ebc496cc0040294ee9448c969998413dc1c5d193f8426143a20aaebc.webp",
-          "alt": "Scarlet & Sage — original product photograph",
-          "width": 899,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3847920901b0a77171b3bed731145ad560aeab21c888ec33b7fad7527b26475e.webp",
-          "alt": "Scarlet & Sage — original product photograph",
-          "width": 899,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1028,36 +866,6 @@
           "alt": "Coral Camellia — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/ba11744605bfa4a99a99b5aab2cc34983b772dd05fe105de4c2b8a6605ea0be3.webp",
-          "alt": "Coral Camellia — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/611558fab3ec47d105b8b549a482d0a238bd11400b91d833b8122924a0e65299.webp",
-          "alt": "Coral Camellia — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f033dc9f37b0fcb28f01dffb53d7140bd0fe960c4999b09ba2d5f4d813a04bd1.webp",
-          "alt": "Coral Camellia — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c0357df73d2558eb7d86a77f06c64d42f0150f5298079c21d820faf52ac7ed1b.webp",
-          "alt": "Coral Camellia — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8c301d2a8f43beed779d4b25cf0d5c86565263567782433d98854125caf5d41f.webp",
-          "alt": "Coral Camellia — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1124,54 +932,6 @@
           "alt": "Scalloped Moon — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/00ef775c4be4bfa0e4129e536d370cb08ea1a2d847b6a15dce8278c4331308de.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/fffa70ee8c2287944b66514eea607663563c931290ef51e71b970d5ddb484d4b.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/17c7198f55c5439038e7143ec6536f41116f110347e0585eac2d775fadf8f99c.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b44f74e63791430c0d54c7364e0018d9a3debf5228daeb54adbeac7ad83ce600.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/53bea890f3fcd9071c0268c39a8309560566560cdf16324b894f7ada77932892.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5ac0eaa3abd8d64be7e586b7b9ca15564b0358182030c11e5873071dce0ade30.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/00f7f3b95ae6d8fa90939ded302048f67ac470a2e1842b37ab6dc53dead2b3d2.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2cf292ae89349bb8ca1f7362a48eb54fb694a8a1649deb0ec5fa8d5c36ac0b90.webp",
-          "alt": "Scalloped Moon — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1269,48 +1029,6 @@
           "alt": "Fuchsia Rosette — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/749eb7e0f1d8e7cb05d1c7d0b23327fa37e0d839eaae71be3f9c937104b995cf.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/106251411496b7be9f914b42d3a082bd2dcc03744cee785ed1a6c802e6300792.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/77005ea6f140590f4fc19ac451e2232bba5a4b47ec9c4bd1422cd6e7e234f34e.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/a501e95b0a2e41c39d9139a535343c6c55bd35bb6f5518ea796158ce5a43f6cf.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/249a7e5c201b03ab8994f2fc67e63f390c39d24690d4e5106c21b1152358889c.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/cacb300d75a270a192ed3b80b546049c351f3bf2d447efffafc7f0540dc9d153.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2932d7d42d0c0e4af59689ce8bf65a25be0249718d10086888d7f1f011718689.webp",
-          "alt": "Fuchsia Rosette — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1407,30 +1125,6 @@
           "alt": "Pomegranate Blossom — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/300eebbe9e729d0e5b6d2da88854b74206d98307545a11cc35403f293da4ae0d.webp",
-          "alt": "Pomegranate Blossom — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f624af507e8ad9afa446b2f72dc1e1bc3d0af591c45723bf5bcc473d255e61fd.webp",
-          "alt": "Pomegranate Blossom — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/606e79da23dcab6a71c07c8df90b9014c978336c55c5becc56af2a3cec5d7f1e.webp",
-          "alt": "Pomegranate Blossom — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/da18eae87dbc0bf1dd533860459ae792080936312bfec7a36f1cb6b6fd743be2.webp",
-          "alt": "Pomegranate Blossom — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1523,78 +1217,6 @@
           "alt": "Lotus Crescent — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/1d582f88c3aac0b9df07e2104cc0052f86c3dbea23b45f5ab89c072cd523e3e4.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/1006439fce4dfb036eea00b399dce0f757e731691642ebd3901c1193ee913ba5.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4e6918e659b7e3f416d79c2bb9d73a7bf45f02e6c2a0c1a812827d04c83b8566.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b55bb88310256e4499cb504754eb7f02290b3d57886a0b4aca0b9f6c5ca238c4.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2c6daeb06311fc25e217d2e33be4d7ec581e1a0867f37b3ec463c1fbde90d76d.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a48f9824b0f417a3a8804723edadffab73b8d302636b44c804dd1e47008e04c0.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a78b11fc0796eb65ed1fff3e56a979ee881c9fe4e6f8e0926fa4b26aea2c8154.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e046133cdd2e2c0fa9dc40a2762ec04dcd2d293633507b87e6d0a6f630a21398.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7b34f68556b4e9608ccc61679b039a51701a580926111cffb04a83d1c67cc0fc.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ce6fcf2183b5ebf204831095ff8509c340064a94d9b7172c68238f74e2d84d75.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/89813cbaa99631de73762606d23ceb6a29174a78d4b060d3eb41433d7a06105c.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e77c75cecfa0595d56fc141e891e3677c0b549c898331c55757f407a57c258f8.webp",
-          "alt": "Lotus Crescent — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1696,60 +1318,6 @@
           "alt": "Deco Lyre — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/c0c952b2f0cfbf418514b9368be3eaa63c555e63aba579f35e60dc1b1d016524.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/06f9d2e513063246bff38856093670b2fbd66947b8b49b725ad39daff2967cea.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/0390853aca0d714531efaaac7a66a0d9b2e6adbcb4a5cc65a9831c44fc08fb33.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/fdc04863adfc9b2728c96b5953c87df3e98366437aef16770f673777348a86c6.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/82b3ea4cc3a5a5b7cb9ebc47df03b4869f57edb02bc891c53dd3fbe9b8cc7183.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/35ffbcb11828f36256e4c3829437950b6c8cafe232ad0634f49823167605130d.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3e991d77df738d52948ef2c99a49da4394e59b74af534c10cd33bd3fd325469a.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/64e568af506ed5589350430bae8d1311a1e5ee674722af99bd54c3b29645fc36.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1e301dd9970bab66b3f3ad89d2a226c97452676d4799ecff0ace56f9b96ed79f.webp",
-          "alt": "Deco Lyre — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1848,30 +1416,6 @@
           "alt": "Nautilus Curl — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/2cb85e5104f62b17f60108b2bc921b8d9d91d75af18e9221281a09092f2f4ab6.webp",
-          "alt": "Nautilus Curl — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/3ef4e17536ae1e92ee51c65095f60a5aab4d78aa34633f535f955d7fb2c326c5.webp",
-          "alt": "Nautilus Curl — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/6261fd2d0346788b9304654db16729d220021cd05750c897ddc705c9b5b2edba.webp",
-          "alt": "Nautilus Curl — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b5f58e72b3464c38781b4f6e65435d0c86ad92d8c2afd981d898aa963ac06d1a.webp",
-          "alt": "Nautilus Curl — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -1965,30 +1509,6 @@
           "alt": "Feather Cascade — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/e40278a0f6469ca16fa4e2181982479ddce0322597b44d36b907695aa002a273.webp",
-          "alt": "Feather Cascade — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e713a7da740e8d49f9704c1a899fe5d99b871f21309b75330d3c62088308ff8a.webp",
-          "alt": "Feather Cascade — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/8f3cc8f255817cd47efbb4daa7effb6cf0f3f5ab8c447f04df839d002d18f71b.webp",
-          "alt": "Feather Cascade — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/56a4fba1253eac1e666a24895ad9b5e547566f890cfc499ec3166bfc15fe82d3.webp",
-          "alt": "Feather Cascade — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -2081,42 +1601,6 @@
           "alt": "Lagoon Hibiscus — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/a4c3c69313c72bade534d7f5049eba9077fcdd88b3233eb6a1b1e07813de5aa0.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ba6f9adda053a23744343efdb9dc7ec83ea058eaf7713a7c4b76835f4ae2fc3f.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4195820d383d6291edfd102be5cdca4028564dca4014a484cd083b40aea575f2.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/54f3b819cc63c8b20b048edf005bff112b4e88b723db8474f786acf2c43647ea.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/166605ee3318434979f6a115247bfa7c3d04b0289e4e870e01ce9360ee8085c3.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/900bc0971db664a0800ed744a5f35ce5c26cd75f87ccc2fb174092d1fe4594bf.webp",
-          "alt": "Lagoon Hibiscus — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -2180,36 +1664,6 @@
           "alt": "Sweetheart Duet — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/17fade1c73b2391e8582aa0ce94957edefbd01229005952e9fe9805fcf1fef8c.webp",
-          "alt": "Sweetheart Duet — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5e4128a13779a74353ea181514896f3fb96080ea143d1859b413e3111ba6c358.webp",
-          "alt": "Sweetheart Duet — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ec2deab85ed3cb8c3b2e488fdf949974cb1c3a47fb79573ce09e72abda866beb.webp",
-          "alt": "Sweetheart Duet — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c02ab77bfa0138535e18163be300ab5d0dd1b5a765ed1fbbe29e7a775741d822.webp",
-          "alt": "Sweetheart Duet — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d599a2a8c0a4db33222b36191270760d5e2ac2610450dadadd2667d17f2b7a9a.webp",
-          "alt": "Sweetheart Duet — original product photograph",
-          "width": 1200,
-          "height": 900
         }
       ],
       "description": "",
@@ -2305,42 +1759,6 @@
           "alt": "Midnight Sunflower — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/c307eccbfba585d51508cf555e6084a9a4f7cac98dc47052d077f9870a383428.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/83b1e50e1a79b0b229ad0ddecc6b60938e4ee0f3ef21351dd3aee6dd5b49483b.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/986cdf3c55d68ea27abfc86b88c82c823bda1e047081b100b4c573372a813b57.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c5b892484190dea0ee38d5267aaffffa2fb41edfcb882d9241f76a256b164cd0.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/fac317f8d485bdda869b7cf1e601a6335318576f6badf5440a47c7674b0ef53b.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/85fc7b245ce13111a52d77d70320f4971a7bca32814115f8a3fb0e8b8e8896cf.webp",
-          "alt": "Midnight Sunflower — original product photograph",
-          "width": 1200,
-          "height": 900
         }
       ],
       "description": "",
@@ -2436,66 +1854,6 @@
           "alt": "Palace Arch — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/798bcceca8ec7b389718588d1b39c83498b3b753b055bdbccce5f49e074295af.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/0cf8f77bc506a9d362962b7a9ac4714e06114d013d4b67f4dbc8884273da4d30.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/96b023b23ca650139a5a9e8a7d15badb68f391f375bf955a826468424516e7d6.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/63d2b992157cebab2ec27b5b05c12e09e3f110cbea338a4e4aeeb475e57c2887.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/eea22cd26f1c2762d3016d400964e9bd5f60709fad37ffe2f7028df387bf21bc.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/77b0dcc3d6dd3f6f7d73abd5428b17b515ab68cf389648abddf30a1bb85fab56.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/c348a7e37e991bc907344d436cc8a1b41e2027e18d540e870e529fa3964e8293.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/bcdad893d01caa3a949589e5571894dac4bf6def22d0ee14b05f34f17cde9e35.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1215f53ec3202e20afb0ddfc91a589694d28996edf75077b0a56cb475edcc226.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2b13f042f51c42d1b0069a74ea98c4ba8a16954af7354bdec01938da76278e7a.webp",
-          "alt": "Palace Arch — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -2593,78 +1951,6 @@
           "alt": "Crimson Marigold — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/430734859ea8590d2114613067d10e8c1e122a443c27dc4ca000735ad36af7db.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c688069893e17200d22a5afdee89f8647c6a937a3f66727750236e6796367c88.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/86016c66341291b839413391322905d6bc0d850c2cc371092df0943e27205daa.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/224d319a23c644298e4c1656ce79ec9be2bf4adf5f41c7ad68e896fcba57c089.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/b9aceee311fa8911cd8fd730090177a3aeca66de608c52cfd048b36ad242055c.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/6c1d916f225c523add8faf4414468cf0d71c7b39ce1d701328006cd7ebaf3173.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3da94af54de0b80d40746c40b0c8f0d334b2c7a5e693c35a15e702fcd55e6bbd.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/6d8e2d63d06bb3d1f2d8f8cb92fcfd94c73510a6647b8c15f71a148c94f7206f.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/3781d0170bd66ac69b63e2825009098c35d66330fd9348fb4e8c574971f8abda.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/32d30c0fddc4f49e396970cf9b025389586b77dca472499c852bccca41c5f3c6.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/aef32e82b99999c149415e7e65324f04e70f7eb5737974fcdd5da527ccf47c3f.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/9efbd58eb2c730fe7b3e463f5f5d1c06847e21d6a4fd95994edac6fdb4535172.webp",
-          "alt": "Crimson Marigold — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -2733,54 +2019,6 @@
           "alt": "Moonlit Medallion — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/6c6e7266a71c68c8da26dca0b9d7a1f88f561329cd4dfec407f8290e2c915fd2.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/95285a3b9795049873cd7df2e40d213a3aa254380a767ded6cecc902c272347b.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/0a666db37f35941d115d69dddd2b875b0c08bbf1d7018658fe8081e408f1d2ea.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/6bb94551429dcff11d8ecb1803bdc0973afb9197d799fee9525444e6645f10a7.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/f2254a85b5fe1675a8ec13303de131c584f04a2021407c272f710100053080e6.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/49dea3a05454cf5830dc6b2e9d47fa86f02253bc38ceec2e7d7f69fced5572a4.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/f3c261a25d60733cb9f277aae77e5e62685994c6b9d10cf613a49f7c94e7f93f.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f0839927e2b05d08ebb296663b9f8c9c8a39aa506a7c2273cce77836dc662ed0.webp",
-          "alt": "Moonlit Medallion — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -2878,54 +2116,6 @@
           "alt": "Starlit Window — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/7b6c67a94bae8c1551335a847e7c03700089cff1b795e97882a6d39f3a45630d.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/a101f0e70323121aeb3456aff3c3971644ac7bb98fcb81e1dd0050bd8f0eef93.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/6eabca110728929a744793b8df2214464dfce4fdc5c71349260175d40c5fab56.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/386ddbc22a032be24eaf4776459361f478b775b2cf2befe27d283e379237c9a2.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8271571c542194944af2bb70fca4446fec8eb8daf7d1b9e36d3ac720491e1486.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/94c7daebcf8fb141a700793b6564b580fa608de31a859b3cd648b0c4bdff47bf.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/30bd35e4e07c7b6610734dd2ae33dd3b6d6d7ef30e31638f9dfa52d96df75ca6.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a94cf337a621980ab8991570cb2eabec66f1a0609f9da045db5c50a17a16572d.webp",
-          "alt": "Starlit Window — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -3023,36 +2213,6 @@
           "alt": "Spring Raindrop — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/12480580ff4a05fa0a95b819008c13d458510b819009c298a598077b1c25050d.webp",
-          "alt": "Spring Raindrop — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5c47c359027145dd7693f2b6c01c7ba814130caf8e047e13600baf0e50c9a598.webp",
-          "alt": "Spring Raindrop — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/db7c3135211fc8c94585706f255b46dd7cb03df60bf1ddae341c4c88e7159ca4.webp",
-          "alt": "Spring Raindrop — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3dd55aa40ce7ac72d01f188e9b93332503883e2b9575d5e8b5f473a8483f2fd1.webp",
-          "alt": "Spring Raindrop — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/0f90974156ecf76e448959a0b024c459ee3c3e64a4c54ec793dbda31bc1edb59.webp",
-          "alt": "Spring Raindrop — original product photograph",
-          "width": 1200,
-          "height": 900
         }
       ],
       "description": "",
@@ -3146,36 +2306,6 @@
           "alt": "Blue Hour Tulips — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/f1c692287c555388223b421e5a3a81c4c73f5d7f1270b2bf689f6b297fc7ba39.webp",
-          "alt": "Blue Hour Tulips — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ccb92045331a99e7380317cd110db0e0d46dc01df76d2c2a5b7bca6942fd4ad8.webp",
-          "alt": "Blue Hour Tulips — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/62c9022ca74acb4e76e3e109db2d5821896e9e218af84fcac2c068050206592f.webp",
-          "alt": "Blue Hour Tulips — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e892abd800294d044312ef039e306054ca694b8848922a94c3c2ad2fb12b6dc8.webp",
-          "alt": "Blue Hour Tulips — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/983ebd9ee5055916f1905be79281c21c0518fca0155d63b378f9c11905e70bfb.webp",
-          "alt": "Blue Hour Tulips — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -3271,36 +2401,6 @@
           "alt": "Pearl Lace — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/c021f8ce365eadf7e243ed6da14de15bbfb2195a9336fec8db9aa786531580c6.webp",
-          "alt": "Pearl Lace — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/9e5d977a7ace59ac9fa4e093b0ef88cbc620552b6168b9e186eb8bfc145fba5b.webp",
-          "alt": "Pearl Lace — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f919f4ad21bf9537cf41438677805bd22e41c658de333094372ed00dab0d366e.webp",
-          "alt": "Pearl Lace — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a6ab0a21860c210eedc2ddbb207ad4537107b16ea0eea5338a8c493952192d5e.webp",
-          "alt": "Pearl Lace — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b78ed1350a04bc42157cd564322366e7f5a39d029183a11f32e891f60868c179.webp",
-          "alt": "Pearl Lace — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -3395,48 +2495,6 @@
           "alt": "Forest Lantern — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/e4a879539dd20ec0c9c30d8cdb54b7a5db5b1f55c92bd9a111008c1a66044dfa.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/42c43373cadc08d288c07b2000385d1bd0a41732cf114b26cb4f28da56b5990b.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/72c546823b947da04587a6dc6ba32859bb009d0f0075485ed337224c82e66dec.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3af58cef6b70082b31166dd8ade13d9c02391f86d067031f9d219ef2a8317efb.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1ae7ca5e6b82580b5cc12e196c07d644cd167111d9e0876220c8a9a9351bcf29.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f3a26af601bf9715203377ecacecd68a43334faf2ca4ba761e8439b44ee3131c.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/04d26428d90ad2de596e0c4fb5bb424e50780a533ec937104c8923951be230fa.webp",
-          "alt": "Forest Lantern — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -3532,60 +2590,6 @@
           "alt": "Gilded Flame — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/977ecfcf8676c9423c75155a7adaf280dc8713ab9c42d5207a11997f4f8bf949.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/0ac9babf5e61d8c88946b94d29a43e6008d28965adb5323d6d7de4eb60c41a79.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8821e7fef07abf05d9311248057b22dd1de5ff32332f65bf83a3a22c095eed0f.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/9b47b35266aede2c39bb5915aab768f7084b78f4d54a85dcf9521632daf13c09.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/282a379030df47d2ece71b27b5a5993d99120a761c09cd921f30d5b1911fd289.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f9969ddfd2436b102bfb1939482dc50e94bef6da6d849ca1e9c26244102d2638.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/0d53f42fcda9337c10bba8afcc9f3fdd1ae978a83fdda4d705349e09729cdbab.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b9961176c8145b4be6082261827f9c879c9429814f79569b9aa8796d21a70a79.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/37332facf3a8ffef465c9b51f0024f3db56eb50124e4ec1eb10e288bed27046b.webp",
-          "alt": "Gilded Flame — original product photograph",
-          "width": 900,
-          "height": 1200
         }
       ],
       "description": "",
@@ -3683,96 +2687,6 @@
           "alt": "Blossom Chimes — client catalogue photograph",
           "width": 1254,
           "height": 1254
-        },
-        {
-          "url": "/catalogue/03d6274f8a5c9dc9227fb5d61a7216d8890a39ae8ae82e9ba8a7e20a52594300.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d5db3d4139896051599d01703b1a532b8d1ef8d4843353d2e689be2904e296fb.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/3a8b68f8fb329e4fafbb1b06e12871d3fd816095d968f6f9630975a3277b5a36.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/106a6c143306a732e0a1e1ce9c0fdb7d5d168d8f5bede8eeae8ceaedc7f52d5e.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a426bd3cd122f636a611a00d59685fee9e16f6d7d80f41ee393f0b7a70a241a8.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1d4d688897b7ac7b2fd0200c671ba247e26bcb72241483b9218fbd7626533ef3.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b7904e7b0bcd94b0961c2237f5803628573f6633202d3d2a802f0c7dae1f53bf.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/960b976986b214c9ebb111f5d6ccae62d9768e5990215c4b8a19ed1075ef18ec.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4d07f27664559b1f642911c5dfdba11527f3220a26c2cde8eb2775523dc9ab2a.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7a48e592e54fa68c516fa337ff255383ef35ec51a3dd9de9f50ced7e1767429f.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/96798b97f77099c6c090a5cbdbe1abacf7289a029bbf74f6277716e0497d03a1.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ce27813f313b0894250c64ecc374cead1fb5d17223d934b90bd73a0ef079ad7d.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ef91bd482e2ffa6b20536f7cc3e19a59287baeefb01d19e18d773180f684c1e2.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e57a16cd59126e61cebeb89375299e7b8daa04dab4ef6c1e0e43704df06e9086.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/45a2b98d26eef2508e413751daf34f4225200146b35e51c1eafc1b08a94df16a.webp",
-          "alt": "Blossom Chimes — original product photograph",
-          "width": 1200,
-          "height": 900
         }
       ],
       "description": "",
@@ -3871,20 +2785,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5ee7537f46fc76a017115973e1b79ef23eeef0ecad29eb33de5b6466b770019c.webp",
-          "alt": "Twin Tides — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/48f0f1e75f1d4ab26ef614da552ab1d55f385fe2e92320fc518a517c2eeac390.webp",
-          "alt": "Twin Tides — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 20 × 20 MM CHAIN LENGTH 20 INCHES",
@@ -3939,20 +2840,7 @@
       "categoryIds": [
         "pendant-necklaces"
       ],
-      "images": [
-        {
-          "url": "/catalogue/09e690b11defd2b918bd2ac299b2f5404097765765c691ef8fcc613250f7ac80.webp",
-          "alt": "Willow & Shell — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5e31427aa16db239df7f879d718f2a64b0c32f2dc313ddb3591bbde4e9d452b3.webp",
-          "alt": "Willow & Shell — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 10 × 10 MM CHAIN LENGTH 18 INCHES",
@@ -4007,20 +2895,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/cc46cce7913353877cb7a05e22a799d2d291719d84716c398bf48f69e03a84c6.webp",
-          "alt": "Woven Square — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/344a4fd8c4f1a4045f0bea9f5e1b5d7fb03a27a4c58b4063ad7d8d03da8d7a69.webp",
-          "alt": "Woven Square — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 18 × 12MM CHAIN LENGTH 18TO 19 INCHES",
@@ -4075,20 +2950,7 @@
       "categoryIds": [
         "pendant-necklaces"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5e59db0bf326398b22941c867d3a26893702eb4fdf1ef2c3885cd0be57ae6981.webp",
-          "alt": "Three Little Shells — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5abf87c8655456f6d0a226a1dff598d981d8bb02f85d75027abfe1b0811a3788.webp",
-          "alt": "Three Little Shells — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -4140,20 +3002,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/7afda15873961a3b70df79c58ba15cc26cd17c2b713a5c2adeb7b229f058030e.webp",
-          "alt": "Evening Kite — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/47c049436cd76626b74f2b7b18e6b5b5437f77c88c3a40c446384069d3f1ee14.webp",
-          "alt": "Evening Kite — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 20 × 15MM CHAIN LENGTH 18 INCHES",
@@ -4208,20 +3057,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/b0d2bd3572931fbf5ff4b41f2a703949fefdc2f52fe6387d21da6460ef102931.webp",
-          "alt": "Tasselled Tile — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/fc525db8810e6b0862475f911596f4fad749afd6b29e246480fa75b25aec25a9.webp",
-          "alt": "Tasselled Tile — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 20 × 10MM CHAIN LENGTH 18 INCHES",
@@ -4276,20 +3112,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/c4a8a0022f95b3426f73ded561eabb1e7794dd6538164bb413607eb86bbe48e9.webp",
-          "alt": "Three Starflowers — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/cf34c24be346521d0498eabce1255e6e2169290a3f8b00e7b4a43fd0d1fcd7f4.webp",
-          "alt": "Three Starflowers — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -4342,26 +3165,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/953026dc2116f63e5987fb80c8c7ed5cd33e6888a9dcc069bb979e09b8c3f580.webp",
-          "alt": "Starlight Link — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ffa931dfa1c63f56ac11771a15467bf3a67c567ea745b0106488d6e663e2b1fe.webp",
-          "alt": "Starlight Link — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/70eb1193b3c9281aa78aeaae54959ca11012f4bd214181ccbef41a8357eaa4c5.webp",
-          "alt": "Starlight Link — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT =24 × 9MM CHAIN LENGTH 17 TO 18INCHES",
@@ -4418,20 +3222,7 @@
       "categoryIds": [
         "pendant-necklaces"
       ],
-      "images": [
-        {
-          "url": "/catalogue/67cc1062da78cb14c5bb1b30b5fca6550272ff80620e2dd3aee8cb7592d46f56.webp",
-          "alt": "Spun Bobbin — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e01526c4fe34b51b7bbdf518ab74ec331662efc5d2cfacfcc11ec3ac8f1001e9.webp",
-          "alt": "Spun Bobbin — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -4483,20 +3274,7 @@
       "categoryIds": [
         "pendant-necklaces"
       ],
-      "images": [
-        {
-          "url": "/catalogue/76de64caf5dee2a962968d2c1e02821ffa17e2fa4ff6b06ad263a022adf13276.webp",
-          "alt": "Paisley Spindle — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b2f8439346946212c01f85148663d53ca42561fc7af43a930fc74a6ab73cd697.webp",
-          "alt": "Paisley Spindle — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 13 × 11 MM CHAIN LENGTH 18 INCHES",
@@ -4551,20 +3329,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/14c1aa5b28642fb2634c08cf50cf1f52b58bb28c62e61f0e336d8cd7221c22f7.webp",
-          "alt": "Twin Kites — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a0f8be404c8c0d17f93a1e158ca3b2c2b452229091e8525d4661a011f13408e0.webp",
-          "alt": "Twin Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 24 × 24 MM CHAIN LENGTH 20 INCHES",
@@ -4619,20 +3384,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/521eba547f5dce47cef0419f4e38b5c907110bd2ff25fbdceb228b2fb235bcfa.webp",
-          "alt": "Daisy Fringe — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7ccb53b44ea8f240b2066fabb54c32231ce7f0a46e394f4496fc2ffc15db34b3.webp",
-          "alt": "Daisy Fringe — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 20 × 13 MM CHAIN LENGTH 18 INCHES",
@@ -4687,20 +3439,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/a6fd75119f64d0db1d4abbd45a2644ec0f7534f7b1b27835c9b1c8da3fbb79d3.webp",
-          "alt": "Heart of the Garden — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b6f9250ae01b5740c48c9c627bde051cfb383431441cd5b0f886aa23b26ebb40.webp",
-          "alt": "Heart of the Garden — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 20 × 14MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -4755,20 +3494,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/8b81935cddf96da07a8f63d7540ee7c0a01a12db18f60cab38be91fa65402b57.webp",
-          "alt": "Crescent Crest — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1151aee30ba8261e40d4a192e69b4adf2878e2b8b6a2ffca16b7409bcccb277a.webp",
-          "alt": "Crescent Crest — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 42 × 18MM CHAIN LENGTH 17 TO18 INCHES",
@@ -4823,26 +3549,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/e0ff6c02b12bb49e3a2642c3d317ddb4569fe3a3c8d4263a401ae42a86a1730c.webp",
-          "alt": "Lucky Horseshoe — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/fa15e45e9a6e90cdc17aad5da35be1d1b010fd127bc9a5ab5e5024cee4ccfacd.webp",
-          "alt": "Lucky Horseshoe — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/aa475288d9298bc290bc75c45a8b4db4ec7fa8ba090a7afbdd44b5e51f093927.webp",
-          "alt": "Lucky Horseshoe — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT =16 × 12MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -4898,20 +3605,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/073c9065b6f217d2d9f35ecf1150ffd108e5205e972424db7ce05c8aee747aa4.webp",
-          "alt": "Midnight Fan — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e83b44417c14db8e39055a8f66f3789c61c4880bc96b28ce7ffd9f4842dba55c.webp",
-          "alt": "Midnight Fan — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -4963,26 +3657,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/1918992af1d40f2797640e95a14043aa8d3c88d89af6bc14323e5a7e1130f297.webp",
-          "alt": "Elephant Courtyard — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/69f0c023dfb7fcb3030f1d9a36c42ca952efce5765098b7d80bce2ec62093e19.webp",
-          "alt": "Elephant Courtyard — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e945e051edbe61255cbaf4596ffcf33ac53bc199d977a5ef3ea3864c3929a6ed.webp",
-          "alt": "Elephant Courtyard — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -5035,20 +3710,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5a82a232d5fdf3602e49c6e786ec1f9426e173919ed9dcca694bb4d82d119195.webp",
-          "alt": "Evening Halo — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/18e94d0a37c64836ef552eeabd13c646483a92118db0cd432f272c6726811411.webp",
-          "alt": "Evening Halo — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT =12 × 12MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -5103,20 +3765,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/4a747eff77753f7a8f9203e3fe0dc668aa83c4d4c80ef5a101570350b3da5de7.webp",
-          "alt": "Little Chevron — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d97a7f7584016f9e8c181318eaae7acbd71290c94f914b5743aa509dd64dd0db.webp",
-          "alt": "Little Chevron — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT =16 × 7MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -5171,26 +3820,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/53a5ddacaffdd2188cc349921752a731a263fd0340fc56bf8d0a5286a5272551.webp",
-          "alt": "Three Dewdrops — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f1764610681f1c91319ca137a0a6d1182147c6318aac6a02c008fcce528e896a.webp",
-          "alt": "Three Dewdrops — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/5acaa5b9517d16ca67c1748c48a0f987b534c79ebfe03573e968e871b647157b.webp",
-          "alt": "Three Dewdrops — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 7 × 25MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -5247,32 +3877,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/1e16bf5b995d28ae05eb77fa1269a5ddb3c341b6443bcc11c634586f37181410.webp",
-          "alt": "Starlit Square — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/541380d191cc3581ffc658559eb61402806723141bc03b0382f8ecc88b1ca497.webp",
-          "alt": "Starlit Square — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8480fe8261bab72db45b46f70367d624d469be6f0b1a986dc85eef074d8fc145.webp",
-          "alt": "Starlit Square — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c47846d39729b43a1c3fad16291772a46690195efedd95ee0c946f9159296224.webp",
-          "alt": "Starlit Square — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 10 × 10 MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -5330,20 +3935,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/76f3d01e4ca5795a234f732fc72e8a7439b35c14664fdf2a5b6bc1e14edc0b10.webp",
-          "alt": "Lantern Lattice — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/829480665175856bc907ee56155887feab8b3b848450297a8aa2ba348806234e.webp",
-          "alt": "Lantern Lattice — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "pendant =13 × 13MM CHAIN LENGTH 17 TO 18INCHES",
@@ -5398,20 +3990,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/4dd2763802b567777e13e748140d92bbbe9a8d639a4a76357af359098b56aff7.webp",
-          "alt": "Crescent Tiara — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/35a1d0249bfaa8241fb735e6a20226bc7b0e2be9f1fa50340208c8d5e6e6d987.webp",
-          "alt": "Crescent Tiara — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "pendant =17 × 9MM CHAIN LENGTH 17 TO 18INCHES",
@@ -5466,32 +4045,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/c4a9dca522db9b7009892bc8c156f3758ea161d4ce15cc29cc1fca2cdc84a1ca.webp",
-          "alt": "Looking Glass — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/837027bbd9df0e2b86118a8abc74d8c2b229e50334e44e324f4989111c59b2cd.webp",
-          "alt": "Looking Glass — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/52150f99cb99ae4cf0f680e8fb75a5610689d2fde9ada7bc33187153c527bac1.webp",
-          "alt": "Looking Glass — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/a6fbaa745537ebf1d59d83a2f8f220107186ad3c478c03c90f002be7cd17f87b.webp",
-          "alt": "Looking Glass — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT =12 × 9MM CHAIN LENGTH 17 TO 18 INCHES",
@@ -5548,20 +4102,7 @@
       "categoryIds": [
         "pendants"
       ],
-      "images": [
-        {
-          "url": "/catalogue/6056f34dba7bb46c5d3d1ff291c49a75143a5156d71e10eb695a40bc5a7e3703.webp",
-          "alt": "River Minnow — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7347a1c9afef2a0135f0722066fe8a00631066daf90563beacaf03188dd5df8d.webp",
-          "alt": "River Minnow — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "37 × 12MM",
@@ -5617,20 +4158,7 @@
       "categoryIds": [
         "mangalsutra"
       ],
-      "images": [
-        {
-          "url": "/catalogue/52fbb07342f9d4c012b2cc0d99eaf1d91c965fc9a125f7b52ef1fbe9bcb1f05a.webp",
-          "alt": "Marigold Heirloom — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4c1bda8accd408e063fc80bd668372122e977df4d41e7992fa70d7c36cfef3c7.webp",
-          "alt": "Marigold Heirloom — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "PENDANT 25 × 27MM CHAIN LENGTH 18 INCHES",
@@ -5686,80 +4214,7 @@
       "categoryIds": [
         "pendants"
       ],
-      "images": [
-        {
-          "url": "/catalogue/82e7b9d05b16ef97f8aa5eeaa0bd489bda2c25aa43a301c78ba76ed87bc1bf54.webp",
-          "alt": "Little Conch — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/7c5ed857e5a1b6bf7148b4b07ce524946e473d0648de75629cbc1debd2b85298.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/42bfd9690b3301cf47c1a315c2c50bfdf38a110416352ace4842ed5fae0d6574.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/beafd64f7cbabefa19da3ea8e8e54f5693f755f4292e40409b83a974db0f6d6c.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8f6932d212854b657a3661bfed121a03ae92f7a3720054e08b6bf956be6d2ebe.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1767547bca3d10a6302b03e2488a86ef74c15712214768a954be4ade414c4baf.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3bc639dec5bfdbc6f21de58899c9e5c9b8df02e58745fc554dbf1d95fb7fab86.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/1e141d16563722834cedcf790416d17035c306d2cb5d3878c2b0d7026e32aa4e.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ed3bd687b3c4a8a4368fee875154701774b719d492f1b99241aae858e8e0e05a.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/63f23c5619a97868600aa2075728f30bfdd56699c64cf466763ce2c2093b51b5.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/769f78ac1e87ef54d236554ae971d4aa4beba4f3bf7d06fbc3f760e46a3eda65.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/37d0a097f9656030b8a2bf608a9c87cfff23cf0fb8cab2a2c749324baf92f7c6.webp",
-          "alt": "Little Conch — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "30 × 13mm",
@@ -5827,32 +4282,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/4b18ca2a2acf6af8c29912bb1100148a7fba9e2b4009c3151b8ee130e86dc2bb.webp",
-          "alt": "Daisy Crown — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f3128d44c6b0aafdea3c4d657ab403cb97c4f12fc12c17e5a2af5ed06a73cfcb.webp",
-          "alt": "Daisy Crown — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b12c6160d6f57c9e0f59dc0936784f653718a5d532b780417af2f22839fe4fa8.webp",
-          "alt": "Daisy Crown — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/6a80b47642007fffb8cf232eca8afdb06bbb431f70de5538e05d60e4a778ed10.webp",
-          "alt": "Daisy Crown — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -5910,20 +4340,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/fb7694edc43d7797b14a82c230730aacc4e32fc7cd8ede235ed04cd56b431990.webp",
-          "alt": "Double Bar — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/43def3540ddcee9fc3fbde901db9372ce8e1b9219c117c1acfffa790d0d34237.webp",
-          "alt": "Double Bar — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -5978,20 +4395,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/861008ced8bb9275cd183503ab203a16a476795b3c1b941f58c1a9073a5ca2e8.webp",
-          "alt": "Bud & Leaf — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ee5d4762dcf6ab52ac613b8c6fbebb1325f0feabc4ff0da192f6c05b5962b531.webp",
-          "alt": "Bud & Leaf — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6046,50 +4450,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/9be046264e6769bdd3615f3809f15bdd2b6022b8a8a9c8f7914823447746ec7c.webp",
-          "alt": "Mint Kites — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/cf875d460be8b1dbafa6a624d3fe92d51cfcce6f74a26fd709f705cd5381f639.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/3d5be8ef660fd122b28841a67501647be754a402df4b950119583b1c0e2e2ee3.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/048fc5057af019118d2aada56b79699066e3894777b815bae9192776fac4b1c3.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/31dcdc7860e2a7b8c4e60ac91b563ef81cb6cc1af358a8fb81aafa95339be763.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f434b9283eacb9b696375146381aac9904df6adcb98e0e4790a0083b3f32c8bd.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d767105eb353de577baf87e9da0da21e0f4ceffd30c871d007d89975c1d2b52e.webp",
-          "alt": "Mint Kites — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6150,32 +4511,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/8ebd0d13d37b3d260e1b53b25c9c86b188cda4d9157cd72e9dbd4d0945ebec06.webp",
-          "alt": "Wishbone Solitaire — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/4c778f192992979882afbb81d4589369358702d6dc41fa087f2c9f06a3b672c6.webp",
-          "alt": "Wishbone Solitaire — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c96b6b9a1c70b1de46159ed4c44af5ce58775cff64e3e493d0b14a94051834f1.webp",
-          "alt": "Wishbone Solitaire — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e8e78f0e05d6beb541fd52044f6bd9ca9891e970a61f94b7f61e78976afb357e.webp",
-          "alt": "Wishbone Solitaire — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6233,14 +4569,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/ee23ac5d92832e917c2e4246ac9620615d80f3be1ea63cd5dfd39526e8083c43.webp",
-          "alt": "Butterfly Moon — client catalogue photograph",
-          "width": 897,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6294,20 +4623,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2cb574f1b472fbfdd048139143105dce14d9cc4e0eaf7ce5196c485d07498ee4.webp",
-          "alt": "Dancing Butterflies — client catalogue photograph",
-          "width": 898,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/490e5926a79f250b29f31d6a2da727383abe7e72d5974c66ddae8642a1414479.webp",
-          "alt": "Dancing Butterflies — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6363,20 +4679,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/c4cd84ac4d4e8de8ec20bec662bc002ade86ba11b9a6a9bcd2a3fc3349f4436c.webp",
-          "alt": "Berry Blossom — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/662ac6ba0e1aa94ab5c825ab7342834ac399a49a1cc00bd0582575d4dbffac5c.webp",
-          "alt": "Berry Blossom — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6431,26 +4734,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/30ab21d172eeecb1e7fc8736da9a31ae0dc42895e7d24f5d31d62bc859382054.webp",
-          "alt": "Wildflower Vine — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f1e5439ddd48d5fb4919768828107479b801c964a3cbd2486fd9aa3480030080.webp",
-          "alt": "Wildflower Vine — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e6092a7574ca86db5405e8a5ecd02391c5ceb9b6df641c01052aa21571a82d4d.webp",
-          "alt": "Wildflower Vine — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -6504,20 +4788,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/3a2a677432cdd05bad06e41ded16312c2cd03968f42f2f482068442059ef8ef1.webp",
-          "alt": "Willow Sprig — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/77383cec4cd43c6d2de1b2ca73e1e4e29a49436fdc9b3cf0fb5569cb417e54ee.webp",
-          "alt": "Willow Sprig — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6572,20 +4843,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/0b97ce393faff26bec3d1c623e4d834dfda5c1f0354e4d256867228c3f7d70e8.webp",
-          "alt": "First Light Solitaire — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b9d2846342dedf145b6edbbba955d33a57a0a48edef2536e9957d876e3e2ba79.webp",
-          "alt": "First Light Solitaire — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6640,14 +4898,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/30d05c44611a386c9ed418e2cd221a0ee8c4e8ac8bc28ec281373792e39e6993.webp",
-          "alt": "Woven Eye — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6701,20 +4952,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/bcfbc769f3645d881a606a8b5a52cf238eb94420fcef705a5b716c1dc2e985aa.webp",
-          "alt": "Gentle Embrace — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/c2ecc0f094f36c9a2f27f7ad7c7b91c03426e064fe1269da7215668718cfb0ea.webp",
-          "alt": "Gentle Embrace — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6769,14 +5007,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/98bfdb7bd11753dcd6d9fb98594975578dad9bfcd76bacf7cb604f8937027953.webp",
-          "alt": "Heartstrings — client catalogue photograph",
-          "width": 898,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6830,32 +5061,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/6edc80f1392be69968f3ce20e0a47ca7b7160bc4ebd51c17ba1845582a280e6e.webp",
-          "alt": "Braided Raindrops — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/ab0db62d786b8822a2ce2dd641675cfb249d375bc14e7b8883b17a953e75591a.webp",
-          "alt": "Braided Raindrops — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d79c2c178a695d246a02a9da7ca1a5fafcc721a78b4de4af1a7b502506030a5f.webp",
-          "alt": "Braided Raindrops — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/e57ccc8dffcef121a7add344d10e4518b18d1991a1d8665646ba46d02ee9ea9c.webp",
-          "alt": "Braided Raindrops — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -6912,14 +5118,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5a325a9343ed0cc6a69307ff7102e1b533df3ea9e310a4b22ce0b89adeb17341.webp",
-          "alt": "Dewdrop Twist — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -6971,20 +5170,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/dd2409b192ae40fe9b444dade83c47f2d7773e3d4f4d39368b708d42cd9a06a5.webp",
-          "alt": "Faceted Ribbon — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/24fbfaeee9974c14ad41c257c080c548a68b5963d25fcf6b8dacb05f690b78df.webp",
-          "alt": "Faceted Ribbon — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7039,26 +5225,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/e9eb867fe2e5ae2a925fefdd596cd50bc65285ca85048220d9ad1ae63fe89d21.webp",
-          "alt": "Breaking Wave — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/336b1a06d87a9b4948b5c362447daf68926bf27f237059a10d707a4a029e41a4.webp",
-          "alt": "Breaking Wave — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2417ba21a57d2543c8b0931c5b90b3bedffe45212326538a5ebb42035736189d.webp",
-          "alt": "Breaking Wave — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7114,20 +5281,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/eb5d2960c651820a00ee615b967f9195bed56ed78238ae71704ef547b6a80260.webp",
-          "alt": "Knotted Gleam — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/82be12e09f7a8270ef3e78cd360a02bc8791c81101db7448556958f7601b09cd.webp",
-          "alt": "Knotted Gleam — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7182,32 +5336,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/4e90fe36c109fdcf4bf44a73736430af03eb7b8a3cd28e1001c4b1de7b6b6f4c.webp",
-          "alt": "Cradled Star — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/bc142f68a601a68a47e706a4a3c7473a5dbc94bb616e012028cb337494def34e.webp",
-          "alt": "Cradled Star — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/46f5447e8c8718738efea78ff879ec7a57d02940c9a5bac93bfaf596d8eee98b.webp",
-          "alt": "Cradled Star — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/d6a06959b3fd85c075d56a62ef174a7d3025b6c766df047785d4847b13f4127b.webp",
-          "alt": "Cradled Star — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7266,20 +5395,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/bf077c893dc2d1aae72dd0b54139897b9763226e93010b4fcfb3b24d4c99cdbc.webp",
-          "alt": "Four of Hearts — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/9ac545812165b75168d87fd6480279fc18ddb3b1038c29b817f89f8f60df962b.webp",
-          "alt": "Four of Hearts — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7334,20 +5450,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/6a4e734e779fdcfdbaa875751ad74993a0307643beb28cdeec7bfe42588731bd.webp",
-          "alt": "Twilight Wings — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/b9fcdae77f41f3a31c97d462f6422abed60f86be7bc86d2574b51d5a2e32939c.webp",
-          "alt": "Twilight Wings — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7402,26 +5505,7 @@
       "categoryIds": [
         "rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/71cf58bb2b320f6bf9dae19d5412cf9e289cfa613aabd6ed1a11486aedcf4398.webp",
-          "alt": "Oval Arabesque — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/32ee65f3789a42a1456036158e9efa013a5765afcd0b534d03fdd945b1627f6d.webp",
-          "alt": "Oval Arabesque — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8b20858d32ed280ebff2fc13b33f6da81e013fef6b82ba2dfd414d593de07690.webp",
-          "alt": "Oval Arabesque — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "ADJUSTABLE",
@@ -7477,32 +5561,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2fae1912cdeadf0463637e3eb7125383664b68d06b41f423c3a93a313d3b5d41.webp",
-          "alt": "Ripple Hoops — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/f9c0a7e16c02ab043d4dbb4321c5264ae980c7ec4a5395cd6168a686e7551731.webp",
-          "alt": "Ripple Hoops — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/66f32dcf3809542f08354eac1b097bc9741b62c26d0a6221d5e53ec170c2be0f.webp",
-          "alt": "Ripple Hoops — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/2bd4b75cc7605a2bdaa2963c4f43ee02148aaf49e6234f5450b730014c5d42b0.webp",
-          "alt": "Ripple Hoops — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 18MM",
@@ -7559,20 +5618,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2024a834b6e7679ffa6dd88114ceac09dad759bf319fd06c256138abe94aa0ce.webp",
-          "alt": "Linked Orbits — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/8aa2a72e1db591c73766f2ef0d99f2afd0f73ab16ba35fe136d73f507243f350.webp",
-          "alt": "Linked Orbits — original product photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "7 × 18MM",
@@ -7625,16 +5671,9 @@
       "handle": "catalogue-82e1d204-48b5-414c-bfb6-b0e4bc0563ac",
       "title": "Budding Branch",
       "categoryIds": [
-        "earrings"
+        "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/41427031682f24518e06e3370bc7da993d3457688332ad9322d5cc53aef149ec.webp",
-          "alt": "Budding Branch — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -7675,7 +5714,7 @@
         "categorySource": "visual_pdf_review_csv_blank"
       },
       "productType": null,
-      "categoryName": "Earrings",
+      "categoryName": "Toe Rings",
       "catalogueOptions": []
     },
     {
@@ -7685,14 +5724,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/86c08c72d25f0e8589bfcd8459d588854f75b4157258ceb7fa0f5f17a46c462e.webp",
-          "alt": "Daisy & Sweetheart — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -7746,26 +5778,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/877dac15071d49229f4dcdf0929a6bd09b2b0339335609ba48b71b152326f9d7.webp",
-          "alt": "Little Bow — client catalogue photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/733555a2f27a95d58aa4b511e492997277e52306a1619292e5594499da60e395.webp",
-          "alt": "Little Bow — original product photograph",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/catalogue/db834195cd42aeff6d37a2a04d924bf19eec1f3ab53a7af7c1ce8283d1373ea2.webp",
-          "alt": "Little Bow — original product photograph",
-          "width": 900,
-          "height": 1200
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "4 × 18MM",
@@ -7822,14 +5835,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/81d750ed42f6b10bd8be67d47eee30f16d5ad74acd9ef25108e9c2092f6e6ea3.webp",
-          "alt": "Filigree Tide — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "7 × 18MM",
@@ -7883,14 +5889,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/3dbb3fec5b3ba50f22b0d650caf2f1470146bcbfda83bc9cb8d1e6aaed35c88e.webp",
-          "alt": "Threefold Twist — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 18MM",
@@ -7944,14 +5943,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/332d5473e4151aefdb8a3fa065f9180ddb7525255f20a9bd4b4a59e7842fe7b6.webp",
-          "alt": "Starlit Sprig — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -8002,14 +5994,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/23fb38ca8f6460466972bd5729aafbec1ec46303cbe7107bcd9abcd49b75a304.webp",
-          "alt": "Petal Kiss — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -8061,14 +6046,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/e404e15ff9655e466c8d8a0398ecab9aeda918e5d0e776916354013b6de1dcd0.webp",
-          "alt": "Wishing Heart — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "7 × 18MM",
@@ -8122,20 +6100,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/c874352c1632553f100094add5886a0f3511252ec9fb1c2bc49fab35b2773de6.webp",
-          "alt": "Ember Diya — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/catalogue/5cd323598389d76577589f73bbd0b4b7e3b7ee040d6980f5b9c9f7dad77b0d50.webp",
-          "alt": "Ember Diya — original product photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "8 × 18MM",
@@ -8190,14 +6155,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/988558d11018aa3ba382728093d8b0a38247afc095465a12d2485a1a027cf726.webp",
-          "alt": "Offset Orbit — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "2.5 × 18MM",
@@ -8251,14 +6209,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/e496de240531e78f88e72294e3c1e3511d1838d25f6290bfc3e9fc333efe511c.webp",
-          "alt": "Dragonfly Flight — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 19MM",
@@ -8312,14 +6263,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2c3f05484bb1539c62c6cc24ad1ad56b3987e4b1e50d652f810530a225c411c4.webp",
-          "alt": "Fine Pleat — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "3 × 19MM",
@@ -8373,14 +6317,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/76cd766ac858d37733843ce2e7ed97e356ccb4db72ee596dd137414df59dc14d.webp",
-          "alt": "Rolling Surf — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 16MM",
@@ -8434,14 +6371,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/6339a500944d0fc485155026c7bd0c7efb48392aac29cb94e34eb88d8f8bbc88.webp",
-          "alt": "Interlocking Loops — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18MM",
@@ -8495,14 +6425,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/da9c7cadf92328d0dc363a12062b794503827d673473d4cd72c41e7b1405f39f.webp",
-          "alt": "Scalloped Arcade — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18MM",
@@ -8556,14 +6479,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/88e32593d2541733ff378360ca16165fcbcf4f4c5db245ca50a935d01c2775cf.webp",
-          "alt": "Sailor’s Star — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 17MM",
@@ -8617,14 +6533,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/be4ac9bd9da4c98c62cc2e6ddd204b8f53c300e405767a91cf7ae8960f32c175.webp",
-          "alt": "Moon Craters — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "7 × 18MM",
@@ -8678,14 +6587,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/1e820aa1ad3e93a571041cbf96a84ad3b622f08cf2b9e98480910c541d181949.webp",
-          "alt": "Triple Horizon — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": null,
@@ -8736,14 +6638,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/15553440e8ba2299a94578230c9fbf4f5a8066957555dd30d7199e13693fb7a4.webp",
-          "alt": "Primrose Curl — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "10 × 18MM",
@@ -8797,14 +6692,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/781a9cfdd504353df6bb857bf266ee368582de01d3cd3e6da81eef80820f4378.webp",
-          "alt": "Mermaid Scales — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 19MM",
@@ -8858,14 +6746,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/ac6c14c095b0673a4e8dbecd058e4946bb606e32ff665c7b89412d2a8bca89d3.webp",
-          "alt": "Beaded Promenade — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 19MM",
@@ -8919,14 +6800,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/50013fedaf6f0f3d788a263ca92b6da7a64511866f673e2e645b3323fac89e75.webp",
-          "alt": "Diamond Trellis — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 19MM",
@@ -8980,14 +6854,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/b5e1a98e27d54f075eb31705927645fe206a144ade52806c14d3d8525e378c7a.webp",
-          "alt": "Forked Lightning — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 18MM",
@@ -9041,14 +6908,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5f10b29eb0ba96bcbd9a6b435c166af42c836c375000d7e179ee718d1fcf91d3.webp",
-          "alt": "Wheat Wrap — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 25MM",
@@ -9102,14 +6962,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/ef837047c332f74098f1cf79d6e1d47de4afa45bfb0b0f50dbbef923c8c4bbbc.webp",
-          "alt": "Harbour Rope — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 25MM",
@@ -9163,14 +7016,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2adfc57f794323943fec32f047beb49a0bcb7992a5502962342bf877ff3a5b62.webp",
-          "alt": "Shadow Daisy — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "8.5 × 18",
@@ -9224,14 +7070,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/43132aca9ba18b9b7ae38b1c48b9d150733a9967e7718fe13356b4cd97470dab.webp",
-          "alt": "Autumn Leaf Trail — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "5 × 17MM",
@@ -9285,14 +7124,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/bfce5d86e476f8bba8fda095167d18f3e01220cf5b1a16e6d3327262100db350.webp",
-          "alt": "Coiled Current — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18MM",
@@ -9346,14 +7178,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/a75def179b45da0490d21655b6bd4b2a765fe1a34eda7091b9ca390f0fea6163.webp",
-          "alt": "Twin Ridgeline — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18MM",
@@ -9407,14 +7232,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/be153c4237c1bdc10c86688d56659076cb71395272a6cfcd4555a2be28f0f6ca.webp",
-          "alt": "Basketweave — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "8 × 18MM",
@@ -9468,14 +7286,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/d128248d209858aab5458579b7c250849c2bfd0c2cfda01d8a999c5167d6321d.webp",
-          "alt": "Paisley Plume — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "10 × 18",
@@ -9529,14 +7340,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/b67785c50bb6a03bd6ea0b185a421ff42303a7b4bbe7987c5e0facf1b97b86ce.webp",
-          "alt": "Infinity Dewdrop — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "7 × 18",
@@ -9590,14 +7394,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/2e850c542f7172ecc1068686922d413be8443faa1cb59aad03076a870e4435bd.webp",
-          "alt": "Sea and Sand — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "3 × 18",
@@ -9651,14 +7448,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/27e6e79fe024aec1d70dd67c82fdcee924029b6146924948fcbc34008fb99b7f.webp",
-          "alt": "Starlit Marquise — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "2.52 × 18",
@@ -9712,14 +7502,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/16767777a77257734103953c495565598f2e9516892dc404d62f1be2d82c499b.webp",
-          "alt": "Crescent Ember — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18",
@@ -9773,14 +7556,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/5307c6256f54fd5dc3f9fd31caf96d5d61938a2d688358d95785ab397805a251.webp",
-          "alt": "Ribbon Tide — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "3 × 18",
@@ -9834,14 +7610,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/c0658820353a343aa028f9e2c796cc367fc65e4bba35609c34b404d301391285.webp",
-          "alt": "Petite Bow — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 19",
@@ -9895,14 +7664,7 @@
       "categoryIds": [
         "toe-rings"
       ],
-      "images": [
-        {
-          "url": "/catalogue/6904124522bccffecd9a727f39dc6d25b094a04309e892b2db93d35df0e564dc.webp",
-          "alt": "Four-Petal Gleam — client catalogue photograph",
-          "width": 1200,
-          "height": 900
-        }
-      ],
+      "images": [],
       "description": "",
       "material": null,
       "dimensions": "6 × 18",
