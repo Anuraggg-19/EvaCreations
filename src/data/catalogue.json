@@ -32,8 +32,7 @@
         "86eb11a2-8a9f-41f8-a464-6c7466796bd1",
         "fc2ebbdc-4aea-452e-acad-e64e129f0459",
         "48e62acc-e95b-45b4-b30a-9cd3b54a2f07",
-        "ff8741ef-18b1-4763-8b1e-e99170c6c18a",
-        "82e1d204-48b5-414c-bfb6-b0e4bc0563ac"
+        "ff8741ef-18b1-4763-8b1e-e99170c6c18a"
       ],
       "shopifyHandle": null
     },
@@ -176,7 +175,8 @@
         "3af65106-931c-4cbb-bf51-e5c0ce944522",
         "6daf5655-72ba-42f2-bb56-686ba969d081",
         "99f8fd14-02ae-46c5-b3da-03f6fc699b08",
-        "115ba58a-aa8d-4926-964c-47899da8f32f"
+        "115ba58a-aa8d-4926-964c-47899da8f32f",
+        "82e1d204-48b5-414c-bfb6-b0e4bc0563ac"
       ],
       "shopifyHandle": null
     },
@@ -7625,7 +7625,7 @@
       "handle": "catalogue-82e1d204-48b5-414c-bfb6-b0e4bc0563ac",
       "title": "Budding Branch",
       "categoryIds": [
-        "earrings"
+        "toe-rings"
       ],
       "images": [
         {
@@ -7675,7 +7675,7 @@
         "categorySource": "visual_pdf_review_csv_blank"
       },
       "productType": null,
-      "categoryName": "Earrings",
+      "categoryName": "Toe Rings",
       "catalogueOptions": []
     },
     {

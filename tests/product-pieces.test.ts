@@ -53,7 +53,7 @@ async function withStore(run: () => Promise<void>) {
 
 test('Shopify designs are listed as separate earrings and pendants', () => withStore(async () => {
   const { products, categories } = await getCatalogue();
-  assert.equal(products.length, designs.length * 2);
+  assert.equal(products.filter(p => p.source === 'shopify').length, designs.length * 2);
   for (const design of designs) for (const option of design.catalogueOptions!) {
     const kind = option.label === 'Earrings' ? 'earrings' : 'pendant';
     const handle = `${mapped[design.id].handle}-${kind}`;
@@ -66,7 +66,7 @@ test('Shopify designs are listed as separate earrings and pendants', () => withS
     assert.deepEqual(page.price, option.price);
     assert.equal(page.available, kind === 'earrings');
     assert.equal(page.dimensions, option.dimensions);
-    assert.equal(page.description, '');
+    assert.ok(page.description.length > 40 && !/dimensions|\dMM/i.test(page.description), page.description);
     assert.equal(page.matchingPiece?.handle, `${mapped[design.id].handle}-${kind === 'earrings' ? 'pendant' : 'earrings'}`);
   }
   for (const c of categories.filter(c => ['earrings', 'pendants'].includes(c.slug))) assert.notEqual(c.image.url, 'https://cdn.shopify.com/set.webp');

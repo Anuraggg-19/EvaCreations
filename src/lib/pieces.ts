@@ -1,3 +1,4 @@
+import { siteDescription, writtenDescription } from './product-text';
 import pieces from '@/data/product-pieces.json';
 import data from '@/data/catalogue.json';
 import mapping from '@/data/shopify-mapping.json';
@@ -18,7 +19,7 @@ const localIdFor = (key: string, field: 'id' | 'handle') =>
 
 /** Shopify text covers both options, so keep only what describes this piece. */
 function pieceDescription(text: string, kind: PieceKind) {
-  const own = text.split('\n').filter(line => !/^\s*(?:(?:dimensions|earrings|pendant(?:\s*\+\s*chain)?):.*|earrings|pendant(?:\s*\+\s*chain)?)\s*$/i.test(line)).join('\n').trim();
+  const own = writtenDescription(text);
   return (kind === 'earrings' ? /\bpendants?\b/i : /\bearrings?\b/i).test(own) ? '' : own;
 }
 
@@ -36,9 +37,9 @@ export function splitPieces(product: Product): Product[] {
       title: `${product.title} ${kind === 'earrings' ? 'Earrings' : 'Pendant'}`,
       design: { id: product.id, handle: product.handle, title: product.title, kind },
       categoryIds: [kind === 'earrings' ? 'earrings' : product.categoryIds.find(id => id !== 'earrings') || option.categoryId],
-      images: gallery[kind], description: pieceDescription(product.description, kind),
+      images: gallery[kind], description: pieceDescription(product.description, kind) || siteDescription(localId, kind),
       productType: kind === 'earrings' ? 'Earrings' : option.label, dimensions: option.dimensions,
-      weight: product.weight && option.weight, price: variant?.price || option.price,
+      weight: option.weight, price: variant?.price || option.price,
       available: variant ? variant.availableForSale : product.available,
       variants: variant ? [variant] : [], catalogueOptions: undefined,
       searchAliases: product.searchAliases?.filter(a => a.toLowerCase().startsWith(kind)) };
