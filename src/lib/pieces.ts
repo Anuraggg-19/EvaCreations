@@ -1,5 +1,6 @@
 import { siteDescription, writtenDescription } from './product-text';
 import pieces from '@/data/product-pieces.json';
+import extraPhotos from '@/data/product-photos.json';
 import data from '@/data/catalogue.json';
 import mapping from '@/data/shopify-mapping.json';
 import type { CatalogueOption, Photo, Product } from './types';
@@ -61,8 +62,10 @@ export function matchesPieceQuery(product: Product, query: string) {
   return earrings === pendant || (product.design.kind === 'earrings') === earrings;
 }
 
-/** The storefront page and photograph for one option of a design in the bag. */
+/** The storefront page and photograph for a bag line, when the site has its own. */
 export function bagPiece(handle: string, optionTitle: string) {
   const kind = optionKind(optionTitle), gallery = photos[localIdFor(handle, 'handle') || ''];
-  return kind && gallery ? { handle: `${handle}-${kind}`, photo: gallery[kind][0] } : null;
+  if (kind && gallery) return { handle: `${handle}-${kind}`, photo: gallery[kind][0] };
+  const lead = (extraPhotos as Record<string, (Photo & { main?: boolean })[]>)[localIdFor(handle, 'handle') || '']?.[0];
+  return lead?.main ? { handle, photo: lead } : null;
 }

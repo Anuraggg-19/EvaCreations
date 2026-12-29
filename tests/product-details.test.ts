@@ -8,6 +8,7 @@ import merchandising from '../src/data/merchandising.json';
 import photos from '../src/data/product-photos.json';
 import care from '../src/data/care.json';
 import { getCatalogue, getProduct, matchingPreviews } from '../src/lib/catalogue';
+import { retiredPhoto } from '../src/lib/shopify';
 import { writtenDescription } from '../src/lib/product-text';
 
 const mapped = mapping.products as Record<string, { id: string; handle: string }>;
@@ -66,7 +67,7 @@ test('unpriced designs are shown without a price until Shopify publishes them', 
     assert.equal(listed.length, 1, design.title);
     const page = (await getProduct(mapped[id].handle))!;
     assert.deepEqual([page.title, page.price, page.available, page.variants, page.categoryIds], [design.title, null, false, [], design.categoryIds]);
-    assert.ok(page.images.length > 3);
+    assert.ok(page.images.length >= 3);
     // The client's working notes and costs never reach the browser.
     for (const key of ['provenance', 'searchAliases', 'catalogueOptions', 'designGroupId']) assert.ok(!(key in listed[0]), key);
   }
@@ -93,4 +94,16 @@ test('text written in Shopify is kept, and size-only text is not', () => {
   for (const text of ['Toe ringDimensions: 8 × 18MM', 'Thumb toe ring', 'Pendant + chainDimensions: 1MMEarrings: 1MMPendant + chain: 2MM', 'Anklet\nDimensions: 10.5 INCHES LENGTH'])
     assert.equal(writtenDescription(text), '', text);
   assert.equal(writtenDescription('A ring with a leaf.\nDimensions: 8MM'), 'A ring with a leaf.');
+});
+
+test('the old dark-cloth photographs are gone, and new Shopify uploads still show', async () => {
+  const file = (n: number) => `https://cdn.shopify.com/s/files/eva-${data.products[0].id}-${String(n).repeat(64)}.webp?v=1`;
+  assert.ok(retiredPhoto(file(1), 1200, 900) && retiredPhoto(file(1), 900, 1200));
+  assert.ok(!retiredPhoto(file(1), 1254, 1254));
+  assert.ok(!retiredPhoto('https://cdn.shopify.com/s/files/my-new-photo.jpg?v=1', 900, 1200));
+  const { products } = await getCatalogue();
+  for (const p of products) {
+    assert.ok(p.images.length > 0, `${p.title} has no photograph`);
+    for (const i of p.images) assert.ok(i.width === i.height || !/[0-9a-f]{64}/.test(i.url), `${p.title}: ${i.url}`);
+  }
 });

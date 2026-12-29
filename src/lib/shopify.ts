@@ -41,10 +41,13 @@ export const productFields = `id handle title description createdAt availableFor
   priceRange{minVariantPrice{amount currencyCode}}
   variants(first:100){nodes{id title availableForSale price{amount currencyCode} compareAtPrice{amount currencyCode} selectedOptions{name value}} pageInfo{hasNextPage}}`;
 type ShopifyProduct = { id:string; handle:string; title:string; description:string; createdAt:string; availableForSale:boolean; images:{nodes:{url:string;altText:string|null;width:number;height:number}[]}; priceRange:{minVariantPrice:Product['price']}; variants:{nodes:Product['variants'];pageInfo:{hasNextPage:boolean}} };
+/** The first import put the raw dark-cloth photographs in Shopify. They are the only imported files that are not square. */
+export const retiredPhoto=(url:string,width?:number|null,height?:number|null)=>
+  /\/eva-[0-9a-f-]{36}-[0-9a-f]{64}\.\w+(?:\?|$)/.test(url)&&!!width&&!!height&&width!==height;
 export function normaliseProduct(p: ShopifyProduct, categoryIds: string[] = []): Product {
   if (p.variants.pageInfo.hasNextPage) throw new Error('This product has more variants than the configured storefront limit.');
   return { id:p.id,handle:p.handle,title:p.title,description:p.description,createdAt:p.createdAt,available:p.availableForSale,
-    images:p.images.nodes.map(i=>({url:i.url,alt:i.altText||p.title,width:i.width||1000,height:i.height||1000})),
+    images:p.images.nodes.filter(i=>!retiredPhoto(i.url,i.width,i.height)).map(i=>({url:i.url,alt:i.altText||p.title,width:i.width||1000,height:i.height||1000})),
     price:p.priceRange.minVariantPrice,compareAtPrice:null,variants:p.variants.nodes,categoryIds,material:null,dimensions:null,
     source:'shopify',identityStatus:'SHOPIFY',shopifyProductId:p.id,shopifyHandle:p.handle };
 }

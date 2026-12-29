@@ -81,7 +81,7 @@ test('the bag shows the chosen piece, and searches keep to it', async () => {
   assert.deepEqual(cart.lines.nodes.map(l => [l.merchandise.product.handle, l.merchandise.image!.url]), [
     ['scalloped-moon-earrings', '/catalogue/scalloped-moon-earrings.webp'],
     ['sweetheart-duet-pendant', '/catalogue/sweetheart-duet-pendant.webp'],
-    ['mint-kites', 'set']]);
+    ['mint-kites', '/catalogue/mint-kites.webp']]);
   const { products } = await getCatalogue();
   const kinds = (q: string) => new Set(products.filter(p => p.design && matchesPieceQuery(p, q)).map(p => p.design!.kind));
   assert.deepEqual(kinds('pearl earrings'), new Set(['earrings']));
